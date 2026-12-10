@@ -103,3 +103,6 @@ The report was finalised after re-checking every number against the archived res
 
 **D-032 (2026-12-10) Learning guide; steady-state value corrected in the spec.**
 `docs/learning_guide.md` walks from the biology to the equations, numerics and results, with commands whose outputs were produced by running them. While writing it, `SCIENTIFIC_SPEC.md` §3 was found to quote the steady state as (0.02149, 0.26474, 0.02149, 0.00569); the code and the archived validation give (0.02154, 0.26466, 0.02154, 0.00570). The spec was corrected; no result depended on the quoted value.
+
+**D-033 (2026-12-10) Follow-up studies in the study browser.**
+`GET /api/studies/study_v1/follow-ups` serves study v2 and the numerical-sensitivity results read-only from their stored summaries; prediction wording is copied from the frozen protocols and verdicts are never recomputed by the API (a test compares them with the summary files). The `/study` page labels both as precomputed. They cannot be re-run from the page: a live run reports final-frame metrics only, not spacing at commitment.

@@ -286,6 +286,33 @@ export interface Study {
   rows: StudyRow[];
 }
 
+export interface V2Level {
+  level: number; n: number; commit_spacing: number; commit_range: [number, number];
+  final_spacing: number | null; stretch_ratio: number;
+}
+export interface FollowUps {
+  study_v2: {
+    study_id: "study_v2"; precomputed: true; title: string; protocol: string; frozen: string; script: string;
+    meta: { runs: number; wall_s: number; code_version: string };
+    checks: {
+      C1: { passed: boolean; runs_compared: number; mismatches: unknown[]; failed: number };
+      C2: { passed: boolean; pairs: number; max_abs_difference: number | null; h: number };
+    };
+    predictions: { id: string; text: string; holds: boolean | null; reference?: number; value?: number;
+                   relative_change?: number | Record<string, number>; not_evaluable_at_levels?: number[]; reason?: string }[];
+    routes: { factor: string; absolute_levels: boolean; levels: V2Level[]; runs_without_commit_spacing: number }[];
+  };
+  numerics_sensitivity: {
+    study_id: "numerics_sensitivity"; precomputed: true; title: string; protocol: string; frozen: string; script: string;
+    meta: { runs: number; wall_s: number; code_version: string };
+    baseline_reproduced: boolean; failed_runs: number; criteria: Record<string, string>;
+    variants: { variant: string; stretch_interpolation: string; accumulator: string; criteria: Record<string, boolean>;
+                v7_runs_equal: number; q2_cells_equal: number; q2_cells: number; q2_runs_equal: number;
+                r2_growth_length: number; r2_v_and_T: number; spacing_change_median: number; spacing_change_max: number;
+                end_time_change_median: number }[];
+  };
+}
+
 export const api = {
   presets: () => call<PresetCatalogue>("/api/presets"),
   evidence: () => call<Evidence>("/api/evidence"),
@@ -312,6 +339,7 @@ export const api = {
   atlas: () => call<Atlas>("/api/atlas"),
   library: () => call<Library>("/api/library"),
   study: (id: string) => call<Study>(`/api/studies/${id}`),
+  followUps: () => call<FollowUps>("/api/studies/study_v1/follow-ups"),
 };
 
 /** One frame (row) of a series. */

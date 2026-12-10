@@ -205,6 +205,20 @@ test("study: heatmap equals stored summary; a re-run matches the stored run", as
   await page.getByTestId(`rerun-${row.index}`).click();
   await expect(page.getByTestId(`study-row-${row.index}`)).toContainText("matches", { timeout: 60_000 });
   await expect(page.getByTestId(`study-row-${row.index}`).getByRole("link", { name: row.run_id })).toBeVisible();
+  // follow-up studies: verdicts and plotted values equal the stored summaries
+  const fu = await (await request.get("/api/studies/study_v1/follow-ups")).json();
+  const sec = page.getByTestId("follow-ups");
+  await expect(sec).toContainText("precomputed results");
+  for (const p of fu.study_v2.predictions) {
+    const want = p.holds === true ? "holds" : p.holds === false ? "does not hold" : "not evaluable";
+    await expect(page.getByTestId(`v2-${p.id}`)).toContainText(want);
+  }
+  const y = await page.getByTestId("v2-plot").evaluate((el: any) => el.data[0].y);
+  expect(y).toEqual(fu.study_v2.routes.find((r: any) => r.factor === "fraction_tip").levels.map((l: any) => l.commit_spacing));
+  await page.getByLabel("Route to an extra band").selectOption("mu_N");
+  await expect.poll(() => page.getByTestId("v2-plot").evaluate((el: any) => el.data[0].y))
+    .toEqual(fu.study_v2.routes.find((r: any) => r.factor === "mu_N").levels.map((l: any) => l.commit_spacing));
+  await expect(page.getByTestId("sensitivity-table").locator("tbody tr")).toHaveCount(fu.numerics_sensitivity.variants.length);
   await page.screenshot({ path: `${SHOTS4}/desktop_study.png`, fullPage: true });
   await page.setViewportSize({ width: 390, height: 844 });
   for (const path of ["/study", "/atlas", "/library"]) {

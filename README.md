@@ -122,7 +122,7 @@ Run the end-to-end tests. They use the installed Google Chrome, a production bui
 cd frontend && npx playwright test
 ```
 
-Every plot in the Studio comes from a solver run on your machine, except the study browser, which shows the stored 580-run study and says so; any of its runs can be re-run from the page to check it. A run is stored with its request, configuration, versions, checksum and warnings, and it can be exported as a zip that reproduces it. Runs with changed coefficients are marked as outside the validated presets. A request identical to an earlier one reuses the stored run and is labelled as reused. Screenshots: `results/milestone3/screenshots/` and `results/milestone4/screenshots/`.
+Every plot in the Studio comes from a solver run on your machine, except the study browser, which shows the stored 580-run study and its two pre-registered follow-ups (spacing at commitment; numerical sensitivity) and says so; any of its runs can be re-run from the page to check it. A run is stored with its request, configuration, versions, checksum and warnings, and it can be exported as a zip that reproduces it. Runs with changed coefficients are marked as outside the validated presets. A request identical to an earlier one reuses the stored run and is labelled as reused. Screenshots: `results/milestone3/screenshots/` and `results/milestone4/screenshots/`.
 
 ### Atlas, library and study browser (Milestone 4)
 

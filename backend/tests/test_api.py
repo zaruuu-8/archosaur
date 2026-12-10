@@ -231,3 +231,22 @@ def test_study_endpoint_marks_live_reproductions(client):
     again = next(r for r in client.get("/api/studies/study_v1").json()["rows"] if r["index"] == row["index"])
     assert again["live"]["band_count"] == row["band_count"]
     assert again["live"]["band_positions"] == pytest.approx(row["band_positions"])
+
+
+def test_follow_ups_serve_stored_verdicts_unchanged(client):
+    d = client.get("/api/studies/study_v1/follow-ups").json()
+    root = Path(__file__).resolve().parents[2] / "results"
+    s2 = json.loads((root / "study_v2" / "summary.json").read_text())
+    v2 = d["study_v2"]
+    assert v2["precomputed"] is True
+    assert {p["id"]: p["holds"] for p in v2["predictions"]} == {k: v["holds"] for k, v in s2["predictions"].items()}
+    assert v2["checks"] == s2["checks"]
+    tip = next(r for r in v2["routes"] if r["factor"] == "fraction_tip")
+    assert [p["commit_spacing"] for p in tip["levels"]] == \
+        [v["commit_spacing"] for v in s2["levels"]["fraction_tip"]["by_level"].values()]
+    s3 = json.loads((root / "numerics_sensitivity" / "summary.json").read_text())
+    ns = d["numerics_sensitivity"]
+    assert ns["baseline_reproduced"] is s3["D0"]["passed"]
+    assert {v["variant"] for v in ns["variants"]} == {"L", "C", "LC"}
+    for v in ns["variants"]:
+        assert v["criteria"] == {k: s3["variants"][v["variant"]][k]["passes"] for k in ("N1", "N2", "N3", "N4")}

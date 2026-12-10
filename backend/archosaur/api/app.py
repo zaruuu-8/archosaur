@@ -184,6 +184,12 @@ def list_studies() -> list[dict]:
     return [{"study_id": k, "title": v["title"], "protocol": v["protocol"]} for k, v in studies.STUDIES.items()]
 
 
+@app.get("/api/studies/study_v1/follow-ups")
+def get_follow_ups() -> dict:
+    """Pre-registered follow-ups to study v1 (stored results, read-only)."""
+    return studies.follow_ups()
+
+
 @app.get("/api/studies/{study_id}")
 def get_study(study_id: str) -> dict:
     if study_id not in studies.STUDIES:

@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import Plot, { AXIS, baseLayout } from "@/components/Plot";
 import { api, Job, Study, StudyRow } from "@/lib/api";
 import { fmt, shortTime } from "@/lib/format";
+import FollowUps from "./FollowUps";
 import "./study.css";
 
 const FACTOR_LABEL: Record<string, string> = {
@@ -70,6 +71,8 @@ export default function StudyPage() {
       </div>
 
       <Inspector study={study} sel={sel} onChanged={load} />
+
+      <FollowUps labels={FACTOR_LABEL} />
     </div>
   );
 }

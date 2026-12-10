@@ -13,3 +13,15 @@
 .as-table summary { cursor: pointer; color: var(--teal); }
 .as-table table { margin-top: 8px; }
 .cell-btn { padding: 2px 8px; font-size: 13px; min-width: 44px; justify-content: center; }
+.follow-ups { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.follow-ups .panel { min-width: 0; }
+.follow-ups > h2 { font-size: 20px; margin: 12px 0 0; }
+.follow-ups h3 { font-size: 16px; margin-bottom: 6px; }
+.follow-ups .checks { list-style: none; padding: 0; margin: 8px 0 12px; font-size: 14px; display: grid; gap: 6px; }
+.follow-ups .table-scroll { overflow-x: auto; margin: 8px 0; }
+.follow-ups table { font-size: 13px; }
+.follow-ups td, .follow-ups th { vertical-align: top; }
+.follow-ups .criteria { display: grid; gap: 2px; font-size: 13px; color: var(--muted); margin: 8px 0; }
+.follow-ups .criteria div { display: flex; gap: 8px; }
+.follow-ups .criteria dt { font-weight: 600; min-width: 2.5em; }
+.follow-ups label { display: block; margin-top: 12px; font-size: 14px; }

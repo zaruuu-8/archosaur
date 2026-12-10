@@ -130,3 +130,72 @@ def load(study_id: str) -> dict:
             "class_counts": summary["class_counts"], "A3": summary.get("A3"),
             "precomputed": True, "q2": {"cells": cells, "v": cfg["q2"]["v"], "T_grow": cfg["q2"]["T_grow"]},
             "q1": factors, "rows": rows}
+
+
+# ------------------------------------------------------------------ follow-ups to study v1
+# Pre-registered follow-ups, served read-only from their stored summaries. Prediction wording is
+# copied from the frozen protocols; verdicts and numbers are read from summary.json, never recomputed.
+
+V2_PREDICTIONS = {
+    "P1": "Longer duration (T at fixed v, 0.5–2×): commitment spacing within 10 % of baseline at every level.",
+    "P2": "Faster growth (v at fixed T, 0.5–1.5×): within 10 % of baseline at every level.",
+    "P3": "Faster NOG removal (μ_N): at least 10 % shorter at 2× than at baseline.",
+    "P4a": "Tip fraction is a stretching artefact: within 10 % of the f_tip 0.8 value at every level from 0.4 to 1.0.",
+    "P4b": "Tip fraction changes the laid-down spacing: at least 10 % shorter at f_tip 1.0 than at 0.4.",
+}
+V2_ROUTES = ("T_fixed_v", "v_fixed_T", "mu_N", "fraction_tip")
+SENS_CRITERIA = {
+    "N1": "Fig. 5B gate (V7) passes at dt 0.02 and 0.01",
+    "N2": "Q2 modal band count equals the baseline in at least 33 of 36 cells, none off by more than one",
+    "N3": "R² of band count on v·T at least 0.90, and at least the R² on v and T separately",
+    "N4": "median change in cell spacing below 5 %",
+}
+
+
+@lru_cache(maxsize=1)
+def follow_ups() -> dict:
+    d2 = ROOT / "results" / "study_v2"
+    s2 = json.loads((d2 / "summary.json").read_text())
+    c2 = json.loads((ROOT / "experiments" / "configs" / "study_v2.json").read_text())
+    preds = s2["predictions"]
+    v2 = {
+        "study_id": "study_v2", "precomputed": True,
+        "title": "Spacing at commitment (pre-registered)",
+        "protocol": c2["protocol"], "frozen": c2["frozen"],
+        "script": "experiments/run_study_v2.py",
+        "meta": json.loads((d2 / "meta.json").read_text()),
+        "checks": s2["checks"],
+        "predictions": [{"id": k, "text": V2_PREDICTIONS[k], **(preds[k] if isinstance(preds, dict) else {"holds": None})}
+                        for k in V2_PREDICTIONS],
+        "routes": [{"factor": f, "absolute_levels": f == "fraction_tip",
+                    "levels": [{"level": float(lv), **v} for lv, v in s2["levels"][f]["by_level"].items()],
+                    "runs_without_commit_spacing": s2["levels"][f]["runs_without_commit_spacing"]}
+                   for f in V2_ROUTES],
+    }
+    d3 = ROOT / "results" / "numerics_sensitivity"
+    s3 = json.loads((d3 / "summary.json").read_text())
+    c3 = json.loads((ROOT / "experiments" / "configs" / "numerics_sensitivity.json").read_text())
+    variants = []
+    for name, opts in c3["variants"].items():
+        if name == "baseline":
+            continue
+        o = s3["variants"][name]
+        variants.append({"variant": name, **opts,
+                         "criteria": {k: o[k]["passes"] for k in SENS_CRITERIA},
+                         "v7_runs_equal": o["N1"]["fraction_v7_runs_equal_to_baseline"],
+                         "q2_cells_equal": o["N2"]["cells_equal"], "q2_cells": o["N2"]["cells_compared"],
+                         "q2_runs_equal": o["N2"]["fraction_q2_runs_equal_to_baseline"],
+                         "r2_growth_length": o["N3"]["r2_growth_length"], "r2_v_and_T": o["N3"]["r2_v_and_T"],
+                         "spacing_change_median": o["N4"]["median_abs_relative_change"],
+                         "spacing_change_max": o["N4"]["max_abs_relative_change"],
+                         "end_time_change_median": o["descriptive"]["median_end_time_change"]})
+    sens = {
+        "study_id": "numerics_sensitivity", "precomputed": True,
+        "title": "Numerical choices in the growth step (pre-registered)",
+        "protocol": c3["protocol"], "frozen": c3["frozen"],
+        "script": "experiments/numerics_sensitivity.py",
+        "meta": json.loads((d3 / "meta.json").read_text()),
+        "baseline_reproduced": s3["D0"]["passed"], "failed_runs": len(s3["failed"]),
+        "criteria": SENS_CRITERIA, "variants": variants,
+    }
+    return {"study_v2": v2, "numerics_sensitivity": sens}
