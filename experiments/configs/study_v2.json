@@ -1,0 +1,21 @@
+{
+  "study_id": "study_v2",
+  "frozen": "2026-12-10",
+  "protocol": "docs/study_v2_protocol.md",
+  "runs_from": "study_v1.q1",
+  "measurement": "spacing between committed neighbours at the first frame from which the committed band count stays >= j",
+  "within_tolerance": 0.10,
+  "shorten_threshold": 0.10,
+  "checks": {
+    "C1": "final band count and median spacing equal study_v1 for every run",
+    "C2": "f_tip = 1.0: every stretch-ratio pair within one cell width h"
+  },
+  "predictions": {
+    "P1": {"factor": "T_fixed_v", "levels": [0.5, 0.75, 1.0, 1.5, 2.0], "test": "within", "reference_level": 1.0},
+    "P2": {"factor": "v_fixed_T", "levels": [0.5, 0.75, 1.0, 1.5], "test": "within", "reference_level": 1.0},
+    "P3": {"factor": "mu_N", "test": "shortens", "reference_level": 1.0, "at_level": 2.0},
+    "P4a": {"factor": "fraction_tip", "levels": [0.4, 0.6, 0.8, 0.9, 1.0], "test": "within", "reference_level": 0.8},
+    "P4b": {"factor": "fraction_tip", "test": "shortens", "reference_level": 0.4, "at_level": 1.0}
+  },
+  "descriptive_only": ["rho_N", "D_C", "k_off", "patterning_zone"]
+}
