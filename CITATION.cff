@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the original model paper."
+title: "ARCHOSAUR: independent implementation of a BMP Turing model of avian digit segmentation"
+version: 0.1.0
+date-released: 2026-12-04
+authors:
+  - name: "[OWNER NAME — to be filled in]"
+license: MIT
+references:
+  - type: article
+    title: "Self-organized BMP signaling dynamics underlie the development and evolution of digit segmentation patterns in birds and mammals"
+    authors:
+      - family-names: Grall
+        given-names: Emmanuelle
+      - family-names: Feregrino
+        given-names: Christian
+      - family-names: Fischer
+        given-names: Sabrina
+      - family-names: De Courten
+        given-names: Aline
+      - family-names: Sacher
+        given-names: Fabio
+      - family-names: Hiscock
+        given-names: Tom W.
+      - family-names: Tschopp
+        given-names: Patrick
+    journal: "Proceedings of the National Academy of Sciences"
+    volume: 121
+    issue: 2
+    start: e2304470121
+    year: 2024
+    doi: 10.1073/pnas.2304470121

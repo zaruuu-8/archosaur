@@ -1,0 +1,64 @@
+# Continuous integration. Nothing here deploys or publishes anything.
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  science:
+    name: Unit tests and reproducible benchmark
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - name: Install (locked)
+        run: uv sync --locked --extra api
+      - name: Unit, API and curation tests
+        run: uv run pytest -q
+      - name: Benchmark (reference preset + three study_v1 rows re-run)
+        run: uv run python scripts/ci_benchmark.py --out ci_benchmark.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ci-benchmark
+          path: ci_benchmark.json
+
+  studio:
+    name: Studio typecheck, build and end-to-end tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - name: Install Chrome for Playwright
+        run: npx playwright install --with-deps chrome
+      - name: End-to-end tests (production build, throwaway runs folder)
+        run: npx playwright test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e2e-results
+          path: |
+            results/milestone4/e2e_results.json
+            results/milestone4/screenshots
+            frontend/test-results

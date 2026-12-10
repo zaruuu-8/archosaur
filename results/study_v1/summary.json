@@ -1,0 +1,1808 @@
+{
+  "n_runs": 580,
+  "n_failed": 0,
+  "failed": [],
+  "class_counts": {
+    "periodic": 575,
+    "irregular": 5
+  },
+  "A1": {
+    "mu_N": [
+      {
+        "level": 0.5,
+        "n": 10,
+        "modal_bands": 2,
+        "band_range": [
+          2,
+          2
+        ],
+        "spacing_median": 18.4765625,
+        "spacing_range": [
+          18.4765625,
+          18.4765625
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 0.75,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 15.8984375,
+        "spacing_range": [
+          15.8984375,
+          15.8984375
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 14.39453125,
+        "spacing_range": [
+          14.39453125,
+          14.39453125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.5,
+        "n": 10,
+        "modal_bands": 4,
+        "band_range": [
+          3,
+          4
+        ],
+        "spacing_median": 12.4609375,
+        "spacing_range": [
+          12.03125,
+          12.4609375
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 2.0,
+        "n": 10,
+        "modal_bands": 4,
+        "band_range": [
+          4,
+          4
+        ],
+        "spacing_median": 11.6015625,
+        "spacing_range": [
+          10.7421875,
+          11.6015625
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      }
+    ],
+    "rho_N": [
+      {
+        "level": 0.5,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 13.10546875,
+        "spacing_range": [
+          13.10546875,
+          13.3203125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 0.75,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 13.75,
+        "spacing_range": [
+          13.75,
+          13.96484375
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 14.39453125,
+        "spacing_range": [
+          14.39453125,
+          14.39453125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.5,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 15.0390625,
+        "spacing_range": [
+          15.0390625,
+          15.0390625
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 2.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 15.46875,
+        "spacing_range": [
+          15.46875,
+          15.46875
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      }
+    ],
+    "D_C": [
+      {
+        "level": 0.5,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 12.67578125,
+        "spacing_range": [
+          12.67578125,
+          12.67578125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 0.75,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 13.75,
+        "spacing_range": [
+          13.75,
+          13.75
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 14.39453125,
+        "spacing_range": [
+          14.39453125,
+          14.39453125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.5,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 15.25390625,
+        "spacing_range": [
+          15.25390625,
+          15.25390625
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 2.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 16.11328125,
+        "spacing_range": [
+          16.11328125,
+          16.11328125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      }
+    ],
+    "k_off": [
+      {
+        "level": 0.5,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 15.68359375,
+        "spacing_range": [
+          15.68359375,
+          15.68359375
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 0.75,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 15.0390625,
+        "spacing_range": [
+          15.0390625,
+          15.0390625
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 14.39453125,
+        "spacing_range": [
+          14.39453125,
+          14.39453125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.5,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 13.53515625,
+        "spacing_range": [
+          13.53515625,
+          13.53515625
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 2.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 13.10546875,
+        "spacing_range": [
+          12.890625,
+          13.10546875
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      }
+    ],
+    "v_fixed_T": [
+      {
+        "level": 0.5,
+        "n": 10,
+        "modal_bands": 2,
+        "band_range": [
+          2,
+          2
+        ],
+        "spacing_median": 15.68359375,
+        "spacing_range": [
+          13.3203125,
+          15.8984375
+        ],
+        "final_length": 31.796875,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 0.75,
+        "n": 10,
+        "modal_bands": 2,
+        "band_range": [
+          2,
+          2
+        ],
+        "spacing_median": 14.1796875,
+        "spacing_range": [
+          14.1796875,
+          14.1796875
+        ],
+        "final_length": 42.96875,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 14.39453125,
+        "spacing_range": [
+          14.39453125,
+          14.39453125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.5,
+        "n": 10,
+        "modal_bands": 4,
+        "band_range": [
+          4,
+          4
+        ],
+        "spacing_median": 15.46875,
+        "spacing_range": [
+          15.46875,
+          15.8984375
+        ],
+        "final_length": 76.484375,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 2.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 20.83984375,
+        "spacing_range": [
+          20.83984375,
+          20.83984375
+        ],
+        "final_length": 99.2578125,
+        "classes": {
+          "periodic": 10
+        }
+      }
+    ],
+    "T_fixed_v": [
+      {
+        "level": 0.5,
+        "n": 10,
+        "modal_bands": 2,
+        "band_range": [
+          2,
+          2
+        ],
+        "spacing_median": 12.890625,
+        "spacing_range": [
+          12.890625,
+          12.890625
+        ],
+        "final_length": 31.796875,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 0.75,
+        "n": 10,
+        "modal_bands": 2,
+        "band_range": [
+          2,
+          2
+        ],
+        "spacing_median": 13.75,
+        "spacing_range": [
+          13.75,
+          13.75
+        ],
+        "final_length": 42.96875,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 14.39453125,
+        "spacing_range": [
+          14.39453125,
+          14.39453125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.5,
+        "n": 10,
+        "modal_bands": 5,
+        "band_range": [
+          5,
+          5
+        ],
+        "spacing_median": 14.82421875,
+        "spacing_range": [
+          14.82421875,
+          14.82421875
+        ],
+        "final_length": 76.484375,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 2.0,
+        "n": 10,
+        "modal_bands": 6,
+        "band_range": [
+          6,
+          6
+        ],
+        "spacing_median": 15.0390625,
+        "spacing_range": [
+          14.609375,
+          15.0390625
+        ],
+        "final_length": 99.2578125,
+        "classes": {
+          "periodic": 10
+        }
+      }
+    ],
+    "patterning_zone": [
+      {
+        "level": 0.5,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 16.7578125,
+        "spacing_range": [
+          16.7578125,
+          16.7578125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 0.75,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 14.82421875,
+        "spacing_range": [
+          14.609375,
+          14.82421875
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 14.39453125,
+        "spacing_range": [
+          14.39453125,
+          14.39453125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.5,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 15.0390625,
+        "spacing_range": [
+          15.0390625,
+          15.25390625
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 2.0,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 16.11328125,
+        "spacing_range": [
+          16.11328125,
+          16.11328125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      }
+    ],
+    "fraction_tip": [
+      {
+        "level": 0.4,
+        "n": 10,
+        "modal_bands": 2,
+        "band_range": [
+          2,
+          2
+        ],
+        "spacing_median": 15.46875,
+        "spacing_range": [
+          15.46875,
+          15.46875
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 0.6,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 16.328125,
+        "spacing_range": [
+          16.328125,
+          16.328125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 0.8,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 14.39453125,
+        "spacing_range": [
+          14.39453125,
+          14.39453125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 0.9,
+        "n": 10,
+        "modal_bands": 3,
+        "band_range": [
+          3,
+          3
+        ],
+        "spacing_median": 13.3203125,
+        "spacing_range": [
+          13.3203125,
+          13.3203125
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      },
+      {
+        "level": 1.0,
+        "n": 10,
+        "modal_bands": 4,
+        "band_range": [
+          4,
+          4
+        ],
+        "spacing_median": 12.890625,
+        "spacing_range": [
+          12.890625,
+          12.890625
+        ],
+        "final_length": 54.140625,
+        "classes": {
+          "periodic": 10
+        }
+      }
+    ]
+  },
+  "A2_cells": [
+    {
+      "v": 0.3,
+      "T_grow": 54,
+      "growth_length": 16.2,
+      "modal_bands": 1,
+      "band_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 5,
+      "spacing_median": null,
+      "final_length": 25.3515625
+    },
+    {
+      "v": 0.4,
+      "T_grow": 54,
+      "growth_length": 21.6,
+      "modal_bands": 2,
+      "band_counts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 13.3203125,
+      "final_length": 30.9375
+    },
+    {
+      "v": 0.5,
+      "T_grow": 54,
+      "growth_length": 27.0,
+      "modal_bands": 2,
+      "band_counts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 13.3203125,
+      "final_length": 36.09375
+    },
+    {
+      "v": 0.6,
+      "T_grow": 54,
+      "growth_length": 32.4,
+      "modal_bands": 2,
+      "band_counts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 13.75,
+      "final_length": 41.6796875
+    },
+    {
+      "v": 0.7,
+      "T_grow": 54,
+      "growth_length": 37.8,
+      "modal_bands": 3,
+      "band_counts": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 14.609375,
+      "final_length": 46.8359375
+    },
+    {
+      "v": 0.8,
+      "T_grow": 54,
+      "growth_length": 43.2,
+      "modal_bands": 3,
+      "band_counts": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.25390625,
+      "final_length": 52.421875
+    },
+    {
+      "v": 0.3,
+      "T_grow": 72,
+      "growth_length": 21.599999999999998,
+      "modal_bands": 2,
+      "band_counts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 14.1796875,
+      "final_length": 30.9375
+    },
+    {
+      "v": 0.4,
+      "T_grow": 72,
+      "growth_length": 28.8,
+      "modal_bands": 2,
+      "band_counts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 13.75,
+      "final_length": 37.8125
+    },
+    {
+      "v": 0.5,
+      "T_grow": 72,
+      "growth_length": 36.0,
+      "modal_bands": 3,
+      "band_counts": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 13.96484375,
+      "final_length": 45.1171875
+    },
+    {
+      "v": 0.6,
+      "T_grow": 72,
+      "growth_length": 43.199999999999996,
+      "modal_bands": 3,
+      "band_counts": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 14.39453125,
+      "final_length": 52.421875
+    },
+    {
+      "v": 0.7,
+      "T_grow": 72,
+      "growth_length": 50.4,
+      "modal_bands": 3,
+      "band_counts": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.0390625,
+      "final_length": 59.7265625
+    },
+    {
+      "v": 0.8,
+      "T_grow": 72,
+      "growth_length": 57.6,
+      "modal_bands": 4,
+      "band_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.46875,
+      "final_length": 66.6015625
+    },
+    {
+      "v": 0.3,
+      "T_grow": 90,
+      "growth_length": 27.0,
+      "modal_bands": 2,
+      "band_counts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 14.1796875,
+      "final_length": 36.09375
+    },
+    {
+      "v": 0.4,
+      "T_grow": 90,
+      "growth_length": 36.0,
+      "modal_bands": 3,
+      "band_counts": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 14.1796875,
+      "final_length": 45.1171875
+    },
+    {
+      "v": 0.5,
+      "T_grow": 90,
+      "growth_length": 45.0,
+      "modal_bands": 3,
+      "band_counts": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 14.39453125,
+      "final_length": 54.140625
+    },
+    {
+      "v": 0.6,
+      "T_grow": 90,
+      "growth_length": 54.0,
+      "modal_bands": 4,
+      "band_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 14.609375,
+      "final_length": 63.1640625
+    },
+    {
+      "v": 0.7,
+      "T_grow": 90,
+      "growth_length": 62.99999999999999,
+      "modal_bands": 4,
+      "band_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.46875,
+      "final_length": 72.1875
+    },
+    {
+      "v": 0.8,
+      "T_grow": 90,
+      "growth_length": 72.0,
+      "modal_bands": 4,
+      "band_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 16.328125,
+      "final_length": 81.2109375
+    },
+    {
+      "v": 0.3,
+      "T_grow": 108,
+      "growth_length": 32.4,
+      "modal_bands": 2,
+      "band_counts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.0390625,
+      "final_length": 41.6796875
+    },
+    {
+      "v": 0.4,
+      "T_grow": 108,
+      "growth_length": 43.2,
+      "modal_bands": 3,
+      "band_counts": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 14.609375,
+      "final_length": 52.421875
+    },
+    {
+      "v": 0.5,
+      "T_grow": 108,
+      "growth_length": 54.0,
+      "modal_bands": 4,
+      "band_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 14.609375,
+      "final_length": 63.1640625
+    },
+    {
+      "v": 0.6,
+      "T_grow": 108,
+      "growth_length": 64.8,
+      "modal_bands": 4,
+      "band_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.0390625,
+      "final_length": 73.90625
+    },
+    {
+      "v": 0.7,
+      "T_grow": 108,
+      "growth_length": 75.6,
+      "modal_bands": 5,
+      "band_counts": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.46875,
+      "final_length": 84.6484375
+    },
+    {
+      "v": 0.8,
+      "T_grow": 108,
+      "growth_length": 86.4,
+      "modal_bands": 5,
+      "band_counts": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 16.11328125,
+      "final_length": 95.390625
+    },
+    {
+      "v": 0.3,
+      "T_grow": 126,
+      "growth_length": 37.8,
+      "modal_bands": 3,
+      "band_counts": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.0390625,
+      "final_length": 46.8359375
+    },
+    {
+      "v": 0.4,
+      "T_grow": 126,
+      "growth_length": 50.400000000000006,
+      "modal_bands": 4,
+      "band_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.0390625,
+      "final_length": 59.7265625
+    },
+    {
+      "v": 0.5,
+      "T_grow": 126,
+      "growth_length": 63.0,
+      "modal_bands": 4,
+      "band_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.0390625,
+      "final_length": 72.1875
+    },
+    {
+      "v": 0.6,
+      "T_grow": 126,
+      "growth_length": 75.6,
+      "modal_bands": 5,
+      "band_counts": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.0390625,
+      "final_length": 84.6484375
+    },
+    {
+      "v": 0.7,
+      "T_grow": 126,
+      "growth_length": 88.19999999999999,
+      "modal_bands": 6,
+      "band_counts": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.0390625,
+      "final_length": 97.5390625
+    },
+    {
+      "v": 0.8,
+      "T_grow": 126,
+      "growth_length": 100.80000000000001,
+      "modal_bands": 6,
+      "band_counts": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.8984375,
+      "final_length": 110.0
+    },
+    {
+      "v": 0.3,
+      "T_grow": 144,
+      "growth_length": 43.199999999999996,
+      "modal_bands": 3,
+      "band_counts": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.46875,
+      "final_length": 52.421875
+    },
+    {
+      "v": 0.4,
+      "T_grow": 144,
+      "growth_length": 57.6,
+      "modal_bands": 4,
+      "band_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.0390625,
+      "final_length": 66.6015625
+    },
+    {
+      "v": 0.5,
+      "T_grow": 144,
+      "growth_length": 72.0,
+      "modal_bands": 5,
+      "band_counts": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.0390625,
+      "final_length": 81.2109375
+    },
+    {
+      "v": 0.6,
+      "T_grow": 144,
+      "growth_length": 86.39999999999999,
+      "modal_bands": 6,
+      "band_counts": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.0390625,
+      "final_length": 95.390625
+    },
+    {
+      "v": 0.7,
+      "T_grow": 144,
+      "growth_length": 100.8,
+      "modal_bands": 6,
+      "band_counts": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.46875,
+      "final_length": 110.0
+    },
+    {
+      "v": 0.8,
+      "T_grow": 144,
+      "growth_length": 115.2,
+      "modal_bands": 7,
+      "band_counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "n_failed": 0,
+      "n_non_periodic": 0,
+      "spacing_median": 15.8984375,
+      "final_length": 124.1796875
+    }
+  ],
+  "A3": {
+    "r2_bands_on_growth_length": 0.950347287403792,
+    "fit_growth_length": [
+      0.6002127526437645,
+      0.05631687629059508
+    ],
+    "r2_bands_on_v_and_T": 0.9251322751322751,
+    "fit_v_T": [
+      -2.5142857142856387,
+      5.238095238095239,
+      0.03333333333333357
+    ],
+    "iso_length_groups": [
+      {
+        "growth_length": 21.6,
+        "cells": [
+          [
+            0.3,
+            72,
+            2,
+            14.1796875
+          ],
+          [
+            0.4,
+            54,
+            2,
+            13.3203125
+          ]
+        ],
+        "equal_modal_counts": true
+      },
+      {
+        "growth_length": 27.0,
+        "cells": [
+          [
+            0.3,
+            90,
+            2,
+            14.1796875
+          ],
+          [
+            0.5,
+            54,
+            2,
+            13.3203125
+          ]
+        ],
+        "equal_modal_counts": true
+      },
+      {
+        "growth_length": 32.4,
+        "cells": [
+          [
+            0.3,
+            108,
+            2,
+            15.0390625
+          ],
+          [
+            0.6,
+            54,
+            2,
+            13.75
+          ]
+        ],
+        "equal_modal_counts": true
+      },
+      {
+        "growth_length": 36.0,
+        "cells": [
+          [
+            0.4,
+            90,
+            3,
+            14.1796875
+          ],
+          [
+            0.5,
+            72,
+            3,
+            13.96484375
+          ]
+        ],
+        "equal_modal_counts": true
+      },
+      {
+        "growth_length": 37.8,
+        "cells": [
+          [
+            0.3,
+            126,
+            3,
+            15.0390625
+          ],
+          [
+            0.7,
+            54,
+            3,
+            14.609375
+          ]
+        ],
+        "equal_modal_counts": true
+      },
+      {
+        "growth_length": 43.2,
+        "cells": [
+          [
+            0.3,
+            144,
+            3,
+            15.46875
+          ],
+          [
+            0.4,
+            108,
+            3,
+            14.609375
+          ],
+          [
+            0.6,
+            72,
+            3,
+            14.39453125
+          ],
+          [
+            0.8,
+            54,
+            3,
+            15.25390625
+          ]
+        ],
+        "equal_modal_counts": true
+      },
+      {
+        "growth_length": 50.4,
+        "cells": [
+          [
+            0.4,
+            126,
+            4,
+            15.0390625
+          ],
+          [
+            0.7,
+            72,
+            3,
+            15.0390625
+          ]
+        ],
+        "equal_modal_counts": false
+      },
+      {
+        "growth_length": 54.0,
+        "cells": [
+          [
+            0.5,
+            108,
+            4,
+            14.609375
+          ],
+          [
+            0.6,
+            90,
+            4,
+            14.609375
+          ]
+        ],
+        "equal_modal_counts": true
+      },
+      {
+        "growth_length": 57.6,
+        "cells": [
+          [
+            0.4,
+            144,
+            4,
+            15.0390625
+          ],
+          [
+            0.8,
+            72,
+            4,
+            15.46875
+          ]
+        ],
+        "equal_modal_counts": true
+      },
+      {
+        "growth_length": 63.0,
+        "cells": [
+          [
+            0.5,
+            126,
+            4,
+            15.0390625
+          ],
+          [
+            0.7,
+            90,
+            4,
+            15.46875
+          ]
+        ],
+        "equal_modal_counts": true
+      },
+      {
+        "growth_length": 72.0,
+        "cells": [
+          [
+            0.5,
+            144,
+            5,
+            15.0390625
+          ],
+          [
+            0.8,
+            90,
+            4,
+            16.328125
+          ]
+        ],
+        "equal_modal_counts": false
+      },
+      {
+        "growth_length": 75.6,
+        "cells": [
+          [
+            0.6,
+            126,
+            5,
+            15.0390625
+          ],
+          [
+            0.7,
+            108,
+            5,
+            15.46875
+          ]
+        ],
+        "equal_modal_counts": true
+      },
+      {
+        "growth_length": 86.4,
+        "cells": [
+          [
+            0.6,
+            144,
+            6,
+            15.0390625
+          ],
+          [
+            0.8,
+            108,
+            5,
+            16.11328125
+          ]
+        ],
+        "equal_modal_counts": false
+      },
+      {
+        "growth_length": 100.8,
+        "cells": [
+          [
+            0.7,
+            144,
+            6,
+            15.46875
+          ],
+          [
+            0.8,
+            126,
+            6,
+            15.8984375
+          ]
+        ],
+        "equal_modal_counts": true
+      }
+    ],
+    "fraction_iso_groups_equal": 0.7857142857142857
+  },
+  "A4_degeneracy": {
+    "1": [
+      [
+        0.3,
+        54
+      ]
+    ],
+    "2": [
+      [
+        0.4,
+        54
+      ],
+      [
+        0.5,
+        54
+      ],
+      [
+        0.6,
+        54
+      ],
+      [
+        0.3,
+        72
+      ],
+      [
+        0.4,
+        72
+      ],
+      [
+        0.3,
+        90
+      ],
+      [
+        0.3,
+        108
+      ]
+    ],
+    "3": [
+      [
+        0.7,
+        54
+      ],
+      [
+        0.8,
+        54
+      ],
+      [
+        0.5,
+        72
+      ],
+      [
+        0.6,
+        72
+      ],
+      [
+        0.7,
+        72
+      ],
+      [
+        0.4,
+        90
+      ],
+      [
+        0.5,
+        90
+      ],
+      [
+        0.4,
+        108
+      ],
+      [
+        0.3,
+        126
+      ],
+      [
+        0.3,
+        144
+      ]
+    ],
+    "4": [
+      [
+        0.8,
+        72
+      ],
+      [
+        0.6,
+        90
+      ],
+      [
+        0.7,
+        90
+      ],
+      [
+        0.8,
+        90
+      ],
+      [
+        0.5,
+        108
+      ],
+      [
+        0.6,
+        108
+      ],
+      [
+        0.4,
+        126
+      ],
+      [
+        0.5,
+        126
+      ],
+      [
+        0.4,
+        144
+      ]
+    ],
+    "5": [
+      [
+        0.7,
+        108
+      ],
+      [
+        0.8,
+        108
+      ],
+      [
+        0.6,
+        126
+      ],
+      [
+        0.5,
+        144
+      ]
+    ],
+    "6": [
+      [
+        0.7,
+        126
+      ],
+      [
+        0.8,
+        126
+      ],
+      [
+        0.6,
+        144
+      ],
+      [
+        0.7,
+        144
+      ]
+    ],
+    "7": [
+      [
+        0.8,
+        144
+      ]
+    ]
+  },
+  "meta": {
+    "study_id": "study_v1",
+    "archosaur_version": "0.1.0",
+    "config_sha256": "4206c67ab196e186030e5f83271c642a3d9778a0eadd27460868eec7343f3823",
+    "wall_time_s": 167.02225404197816,
+    "created": "2026-12-04T22:25:39+0100"
+  }
+}

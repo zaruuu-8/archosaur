@@ -1,0 +1,433 @@
+{
+  "schema_version": "1",
+  "curated": "2026-12-09",
+  "scope": "Six archosaurs for comparison of a few documented limb and integument traits. Context for the model, not input to it. No extinct species is a simulation template, and no gene expression is assigned to an extinct species.",
+  "evidence_labels": [
+    {
+      "id": "direct",
+      "label": "Direct observation",
+      "definition": "Seen in living animals or embryos."
+    },
+    {
+      "id": "fossil",
+      "label": "Fossil evidence",
+      "definition": "Read from described fossil specimens, including bone correlates such as attachment sites."
+    },
+    {
+      "id": "inference",
+      "label": "Evolutionary inference",
+      "definition": "Inferred from related species or a phylogeny, not observed in this taxon."
+    },
+    {
+      "id": "computational",
+      "label": "Computational hypothesis",
+      "definition": "A model-based explanation, tested against data but not a measurement."
+    },
+    {
+      "id": "unknown",
+      "label": "Unknown",
+      "definition": "Not established, or not yet backed by a source verified for ARCHOSAUR."
+    }
+  ],
+  "traits": [
+    {
+      "id": "time",
+      "label": "Time range (literature)"
+    },
+    {
+      "id": "manus",
+      "label": "Forelimb digits"
+    },
+    {
+      "id": "pes",
+      "label": "Hindlimb digits"
+    },
+    {
+      "id": "integument",
+      "label": "Feathers or scales"
+    },
+    {
+      "id": "model",
+      "label": "Link to the ARCHOSAUR model"
+    }
+  ],
+  "species": [
+    {
+      "id": "gallus",
+      "name": "Gallus gallus",
+      "common": "Chicken (red junglefowl, domesticated)",
+      "status": "living",
+      "group": "Bird: a living dinosaur",
+      "traits": {
+        "time": {
+          "value": "Living species",
+          "evidence": "direct",
+          "sources": [],
+          "note": "PBDB lists Late Pleistocene to Holocene occurrences."
+        },
+        "manus": {
+          "value": "Three wing digits. Which ancestral digits they are is debated.",
+          "evidence": "inference",
+          "sources": [
+            {
+              "id": "S-14",
+              "locator": "title and thesis (frame shift: 1,2,3 = 2,3,4)"
+            },
+            {
+              "id": "S-15",
+              "locator": "title (embryological evidence for digits 1, 2, 3)"
+            },
+            {
+              "id": "S-09",
+              "locator": "Abstract; Discussion (phalanx loss without a frame shift)"
+            }
+          ],
+          "note": "The count is directly observable; the identity of the digits is the inferred, contested part."
+        },
+        "pes": {
+          "value": "Each toe has its own phalangeal formula: digit III is longer than digit IV but has one fewer phalanx.",
+          "evidence": "direct",
+          "sources": [
+            {
+              "id": "S-01",
+              "locator": "Results, growth and segmentation of chicken digits; Fig. 5A"
+            }
+          ]
+        },
+        "integument": {
+          "value": "Feathers",
+          "evidence": "direct",
+          "sources": [],
+          "note": "Observable in the living animal; no citation needed."
+        },
+        "model": {
+          "value": "Reference organism. The published model was compared with chicken hindlimb digits III and IV.",
+          "evidence": "computational",
+          "sources": [
+            {
+              "id": "S-01",
+              "locator": "Fig. 5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "archaeopteryx",
+      "name": "Archaeopteryx",
+      "common": "Early avialan, Solnhofen Archipelago, Bavaria",
+      "status": "extinct",
+      "group": "Avialan (bird-line) dinosaur",
+      "traits": {
+        "time": {
+          "value": "Late Jurassic: Kimmeridgian/Tithonian boundary to early Tithonian",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-08",
+              "locator": "Abstract; Geological setting"
+            }
+          ],
+          "note": "PBDB's occurrence range extends into the Early Cretaceous (Barremian). That later range is not supported by S-08 and is not resolved here."
+        },
+        "manus": {
+          "value": "Three digits, phalangeal formula 2-3-4",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-09",
+              "locator": "Discussion, citing S-08"
+            }
+          ]
+        },
+        "pes": {
+          "value": "Phalangeal formula 2-3-4-5-0 in most specimens; the Solnhofen specimen differs on digit IV",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-08",
+              "locator": "Description, pes"
+            }
+          ]
+        },
+        "integument": {
+          "value": "Pennaceous feathers preserved in some specimens",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-16",
+              "locator": "title"
+            },
+            {
+              "id": "S-08",
+              "locator": "Description: no feathers preserved in the 12th specimen"
+            }
+          ],
+          "note": "Preservation varies by specimen."
+        },
+        "model": {
+          "value": "Not modelled. Fossils record bones, not signalling dynamics.",
+          "evidence": "unknown",
+          "sources": []
+        }
+      }
+    },
+    {
+      "id": "velociraptor",
+      "name": "Velociraptor mongoliensis",
+      "common": "Dromaeosaurid, Mongolia",
+      "status": "extinct",
+      "group": "Non-avian theropod dinosaur",
+      "traits": {
+        "time": {
+          "value": "Late Cretaceous (Campanian); type horizon Djadokhta Formation, Mongolia",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-25",
+              "locator": "Systematic palaeontology (type horizon)"
+            },
+            {
+              "id": "S-13",
+              "locator": "Methods (IGM 100/976, Tugrugeen Shireh)"
+            }
+          ]
+        },
+        "manus": {
+          "value": "Three long fingers with strongly curved claws; the second finger longest, the first shortest",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-25",
+              "locator": "Postcranium, forelimb"
+            }
+          ],
+          "note": "No phalangeal formula given in the parts of the source that were read."
+        },
+        "pes": {
+          "value": "Four toes, the first reduced; toe II held off the ground with an enlarged sickle-shaped claw; short, robust metatarsus",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-25",
+              "locator": "Postcranium, hindlimb; Introduction"
+            },
+            {
+              "id": "S-20",
+              "locator": "Introduction (eudromaeosaurs incl. Velociraptor)"
+            },
+            {
+              "id": "S-21",
+              "locator": "text after Fig. 2: dromaeosaurid metatarsus proportions"
+            }
+          ]
+        },
+        "integument": {
+          "value": "Quill knobs on the forearm: attachment sites of large feathers",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-11",
+              "locator": "Abstract"
+            }
+          ],
+          "note": "The feathers themselves are not preserved; their presence is read from the bone."
+        },
+        "model": {
+          "value": "Not modelled. No developmental or molecular data exist for this species.",
+          "evidence": "unknown",
+          "sources": []
+        }
+      }
+    },
+    {
+      "id": "tyrannosaurus",
+      "name": "Tyrannosaurus rex",
+      "common": "Tyrannosaurid, western North America",
+      "status": "extinct",
+      "group": "Non-avian theropod dinosaur",
+      "traits": {
+        "time": {
+          "value": "Late Cretaceous (Maastrichtian); e.g. specimen MOR 1125 from the Hell Creek Formation, Montana",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-22",
+              "locator": "Section 2, taphonomic and geologic context"
+            }
+          ],
+          "note": "One specimen's formation, not the species' full range; see also the PBDB range."
+        },
+        "manus": {
+          "value": "Two functional fingers; the third reduced to a metacarpal splint",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-12",
+              "locator": "Abstract (stated for tyrannosaurids)"
+            }
+          ],
+          "note": "A family-level statement made in comparison, not a description of a T. rex specimen."
+        },
+        "pes": {
+          "value": "Arctometatarsalian foot",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-21",
+              "locator": "Methods (nomenclature note)"
+            }
+          ],
+          "note": "Stated for tyrannosaurids as a group, not from a T. rex foot description. Digit count not yet sourced."
+        },
+        "integument": {
+          "value": "Scaly skin preserved on specimens",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-19",
+              "locator": "Abstract"
+            },
+            {
+              "id": "S-24",
+              "locator": "Abstract"
+            }
+          ],
+          "note": "Preserved skin patches are limited; they do not show the covering of the whole body."
+        },
+        "model": {
+          "value": "Not modelled.",
+          "evidence": "unknown",
+          "sources": []
+        }
+      }
+    },
+    {
+      "id": "allosaurus",
+      "name": "Allosaurus",
+      "common": "Allosauroid, Late Jurassic",
+      "status": "extinct",
+      "group": "Non-avian theropod dinosaur",
+      "traits": {
+        "time": {
+          "value": "Late Jurassic, Morrison Formation; one Allosaurus-bearing quarry dated 152.18 ± 0.29 Ma (Kimmeridgian–Tithonian boundary)",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-23",
+              "locator": "Geologic setting (Mygatt-Moore Quarry)"
+            }
+          ],
+          "note": "One site's radiometric date, not the genus' full range; see the PBDB range."
+        },
+        "manus": {
+          "value": "Three fingers (I-III), phalangeal formula 2-3-4, each with a strongly curved claw; distal carpals 1 and 2 fused in 14 of 18 specimens from one quarry",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-26",
+              "locator": "Manus, p. 41"
+            },
+            {
+              "id": "S-17",
+              "locator": "Discussion, citing Madsen (1976)"
+            }
+          ],
+          "note": "Carpal fusion shows within-species variation, independent of size."
+        },
+        "pes": {
+          "value": "Four toes, phalangeal formula 2-3-4-5-0; only II-IV bear weight, toe I is a dewclaw",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-26",
+              "locator": "Pes, pp. 47-48"
+            }
+          ],
+          "note": "From Cleveland-Lloyd Quarry material. Madsen was unsure how to identify one metatarsal fragment (possibly metatarsal V)."
+        },
+        "integument": {
+          "value": "Scaly skin confirmed",
+          "evidence": "fossil",
+          "sources": [
+            {
+              "id": "S-24",
+              "locator": "Abstract"
+            }
+          ],
+          "note": "From a review; the original skin descriptions were not read here."
+        },
+        "model": {
+          "value": "Not modelled.",
+          "evidence": "unknown",
+          "sources": []
+        }
+      }
+    },
+    {
+      "id": "alligator",
+      "name": "Alligator mississippiensis",
+      "common": "American alligator",
+      "status": "living",
+      "group": "Crocodilian: an archosaur, not a dinosaur",
+      "traits": {
+        "time": {
+          "value": "Living species",
+          "evidence": "direct",
+          "sources": [],
+          "note": "PBDB lists occurrences from the Miocene onward."
+        },
+        "manus": {
+          "value": "Five fingers; IV and V lack claws",
+          "evidence": "inference",
+          "sources": [
+            {
+              "id": "S-10",
+              "locator": "Results (crocodilian forelimb)"
+            }
+          ],
+          "note": "Shown for Caiman, Osteolaemus and Crocodylus, not for Alligator itself."
+        },
+        "pes": {
+          "value": "Digit V lost; digit IV lacks a claw",
+          "evidence": "inference",
+          "sources": [
+            {
+              "id": "S-10",
+              "locator": "Results (crocodilian hindlimb)"
+            }
+          ],
+          "note": "Same three crocodilian species as above."
+        },
+        "integument": {
+          "value": "Scales; no feathers",
+          "evidence": "direct",
+          "sources": [],
+          "note": "Observable in the living animal."
+        },
+        "model": {
+          "value": "Not modelled. S-01 compares chicken and mouse, not crocodilians.",
+          "evidence": "unknown",
+          "sources": [
+            {
+              "id": "S-01",
+              "locator": "species studied"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "reference_points": [
+    {
+      "text": "Ancestral amniote limbs probably had phalangeal formula 2-3-4-5-3 (hand) and 2-3-4-5-4 (foot).",
+      "evidence": "inference",
+      "sources": [
+        {
+          "id": "S-10",
+          "locator": "Introduction"
+        }
+      ]
+    }
+  ]
+}

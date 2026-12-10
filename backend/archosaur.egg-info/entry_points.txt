@@ -1,0 +1,2 @@
+[console_scripts]
+archosaur = archosaur.cli:main

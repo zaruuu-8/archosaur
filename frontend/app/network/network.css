@@ -1,0 +1,34 @@
+.net-page h1 { font-size: 24px; margin-bottom: 6px; }
+.lede { max-width: 72ch; }
+.net-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; margin-top: 16px; }
+.net-canvas { height: 520px; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+.net-canvas .react-flow { flex: 1; --xy-background-color: transparent; --xy-edge-stroke: #74CAB4; }
+.net-detail { padding: 16px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
+.net-detail h2 { font-size: 17px; }
+.net-detail code, .edge-table code { font-size: 12.5px; color: var(--bone); white-space: normal; }
+.conn { list-style: none; padding: 0; margin: 0; }
+.conn button, .edge-table button { text-align: left; }
+
+.gnode { padding: 10px 14px; border-radius: 8px; background: var(--panel); border: 1.5px solid var(--teal); min-width: 150px; display: flex; flex-direction: column; gap: 2px; cursor: pointer; }
+.gnode b { font-size: 15px; }
+.gnode small { color: var(--muted); font-size: 11.5px; }
+.gnode.expression { border-style: dashed; border-color: var(--amber); }
+.gnode.activity { border-color: var(--text); box-shadow: inset 0 0 0 3px var(--panel), inset 0 0 0 4.5px var(--text); background: var(--raised); }
+.gnode.sel { outline: 2px solid var(--amber); outline-offset: 3px; }
+.gnode .react-flow__handle { opacity: 0; width: 4px; height: 4px; min-width: 0; min-height: 0; border: 0; }
+
+.react-flow__edge.inhibition path.react-flow__edge-path { stroke: #E58F7B; stroke-dasharray: 6 4; stroke-width: 2; }
+.react-flow__edge.activation path.react-flow__edge-path, .react-flow__edge.production path.react-flow__edge-path { stroke: #74CAB4; stroke-width: 2; }
+.react-flow__edge.binding path.react-flow__edge-path { stroke: #9DB6B5; stroke-dasharray: 2 4; stroke-width: 2; }
+.react-flow__edge.sel path.react-flow__edge-path { stroke-width: 3.5; }
+.react-flow__edge:focus-visible path.react-flow__edge-path { stroke: var(--amber); }
+.react-flow__controls button { background: var(--raised); border-color: var(--border); }
+.react-flow__controls button svg { fill: var(--text); }
+
+.legend { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 10px 14px; border-top: 1px solid var(--border-soft); font-size: 12.5px; color: var(--muted); }
+.legend li { display: flex; align-items: center; gap: 6px; }
+.swatch { display: inline-block; width: 18px; height: 12px; border-radius: 3px; border: 1.5px solid var(--teal); }
+.swatch.expression { border-style: dashed; border-color: var(--amber); }
+.swatch.activity { border-color: var(--text); background: var(--raised); }
+.tbl-title { margin: 28px 0 8px; font-size: 16px; }
+@media (max-width: 900px) { .net-grid { grid-template-columns: 1fr; } .net-canvas { height: 440px; } }

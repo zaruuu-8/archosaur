@@ -1,0 +1,160 @@
+{
+  "schema_version": "1",
+  "written": "2026-12-08",
+  "note": "Original summaries. Each point cites the sources it rests on; points without a source are ARCHOSAUR's own explanation and are marked as such.",
+  "science_vs_fiction": [
+    {
+      "id": "dna",
+      "question": "Could dinosaur DNA survive in a fossil?",
+      "short": "No authenticated non-avian dinosaur DNA exists, and measured decay rates make survival over 66 million years implausible.",
+      "points": [
+        {
+          "text": "DNA in bone breaks down exponentially. In 158 radiocarbon-dated moa bones from New Zealand, a 242 base-pair mitochondrial fragment had an average half-life of 521 years.",
+          "sources": [
+            "S-07"
+          ]
+        },
+        {
+          "text": "That rate was measured at an effective burial temperature of 13.1 °C and varied a lot between bones; nuclear DNA broke down at least twice as fast. The oldest DNA recovered so far is environmental DNA from sediments in northern Greenland, about 2 million years old.",
+          "sources": [
+            "S-07",
+            "S-06"
+          ]
+        },
+        {
+          "text": "The youngest Tyrannosaurus rex occurrences in the Paleobiology Database sit at the end of the Cretaceous, 66 million years ago: more than thirty times older than the oldest DNA recovered so far.",
+          "sources": [
+            "S-18",
+            "S-06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genotype",
+      "question": "If we had a genome, would we have the animal?",
+      "short": "A genome is a set of instructions read by a developing embryo; the body is built by that process, not printed from the sequence.",
+      "points": [
+        {
+          "text": "The phenotype, an animal's form, comes from development: cells signal to each other, divide, move and commit to fates over time. The same genes can give different forms if timing or growth differ.",
+          "sources": [],
+          "own": true
+        },
+        {
+          "text": "ARCHOSAUR shows one small case. In the published model, the number of joint-associated bands in a digit depends on how fast the digit grows and how long it patterns, with the molecular network held fixed.",
+          "sources": [
+            "S-01"
+          ],
+          "link": {
+            "href": "/study",
+            "label": "See the study browser"
+          }
+        },
+        {
+          "text": "This model is a hypothesis about chicken and mouse digits. It cannot turn a DNA sequence into an anatomy.",
+          "sources": [
+            "S-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grn",
+      "question": "What is a gene regulatory network, and can we edit one into a dinosaur?",
+      "short": "A gene regulatory network describes which genes and signals switch each other on or off. Changing one can shift a trait, as experiments in chicken embryos show, but that does not make a dinosaur.",
+      "points": [
+        {
+          "text": "In the ARCHOSAUR model, pSMAD activity represses GDF5 and NOG expression, while NOG binds GDF5 and blocks its signal. Those feedback loops can produce evenly spaced stripes.",
+          "sources": [
+            "S-01",
+            "S-02"
+          ],
+          "link": {
+            "href": "/network",
+            "label": "Open the gene network"
+          }
+        },
+        {
+          "text": "Researchers used inhibitors to restore an ancestral pattern of signalling in the embryonic face of chickens (the frontonasal ectodermal zone and a WNT-responsive region). The resulting premaxillae grouped geometrically with ancestral fossil forms rather than beaked birds, and the palate shifted toward an ancestral shape.",
+          "sources": [
+            "S-05"
+          ]
+        },
+        {
+          "text": "Such experiments change one trait in a living bird. They do not recover an extinct species' genome or developmental program.",
+          "sources": [
+            "S-05"
+          ],
+          "own": true
+        }
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "question": "How much do we really know about extinct dinosaurs?",
+      "short": "Bones are well documented; soft tissue, colour, behaviour and gene expression mostly have to be inferred, and some basic questions are still open.",
+      "points": [
+        {
+          "text": "Feathers in Velociraptor are inferred from quill knobs on one forearm bone. The feathers themselves were not preserved.",
+          "sources": [
+            "S-11"
+          ]
+        },
+        {
+          "text": "Even living birds raise open questions: whether the three wing digits correspond to ancestral digits 1-2-3 or 2-3-4 is still debated, with embryological, fossil and gene-expression arguments on several sides.",
+          "sources": [
+            "S-14",
+            "S-15",
+            "S-09"
+          ]
+        },
+        {
+          "text": "Fossils of one genus vary. Specimens referred to Archaeopteryx differ a lot in limb-bone proportions and teeth, and S-08 discusses possible explanations, including speciation within the Solnhofen Archipelago.",
+          "sources": [
+            "S-08"
+          ]
+        }
+      ],
+      "link": {
+        "href": "/atlas",
+        "label": "Compare documented traits in the atlas"
+      }
+    },
+    {
+      "id": "hybrids",
+      "question": "Why are movie-style dinosaur hybrids fiction?",
+      "short": "They would need a complete extinct genome, a way to combine it with other species, and a developmental system able to build the result. None of these exist.",
+      "points": [
+        {
+          "text": "There is no authenticated non-avian dinosaur genome to start from (see the first question).",
+          "sources": [
+            "S-07",
+            "S-06"
+          ]
+        },
+        {
+          "text": "Combining genes from several species does not add up to a predictable body, because form comes from development (see the second question).",
+          "sources": [],
+          "own": true
+        },
+        {
+          "text": "Birds are living dinosaurs and crocodilians are their closest living relatives, so real comparisons go through living species, as this lab does with the chicken.",
+          "sources": [
+            "S-18"
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "The model is one-dimensional and non-dimensional. Lengths and times are model units, not millimetres or hours.",
+    "Growth is imposed, not emergent; commitment is a hard freeze at a fixed distance from the tip.",
+    "The tip boundary (PFR) is a relaxation rule, not a mechanism.",
+    "Band counts are model outputs, candidate joint-associated regions, not anatomical joints.",
+    "Reproduction of the paper is qualitative and partial; one published parameter set does not pattern in this implementation.",
+    "There is no numerical comparison with the authors' MATLAB code (no MATLAB or Octave was used).",
+    "The study varies parameters 0.5 to 2 times around a single baseline, so behaviour outside that range is unknown.",
+    "Nothing in the model bears on non-avian dinosaurs, except that birds are living dinosaurs and the chicken is the reference organism.",
+    "The atlas shows a handful of traits; many cells are marked 'not yet sourced' rather than filled from memory."
+  ]
+}

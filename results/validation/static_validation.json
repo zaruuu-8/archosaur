@@ -1,0 +1,627 @@
+{
+  "protocol": "docs/validation_protocol.md (frozen 2026-12-04)",
+  "archosaur_version": "0.1.0",
+  "reference_scripts_commit": "5f3341daccfe16d062ec851ddacecc1b725c55d0",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "machine": "arm64"
+  },
+  "created": "2026-12-04T19:32:05+0100",
+  "quick_mode": false,
+  "gates": {
+    "V1": {
+      "config": {
+        "schema_version": "1",
+        "model_id": "grall2024_bmp_turing",
+        "preset": "fig3b_static",
+        "params": {
+          "mu_G": 0.1,
+          "mu_N": 6.7,
+          "mu_S": 1.0,
+          "rho_G": 1.0,
+          "rho_N": 10.0,
+          "rho_S": 1.0,
+          "k_on": 40.0,
+          "k_off": 40.0,
+          "K_G": 0.01,
+          "K_N": 0.01,
+          "n_G": 8.0,
+          "n_N": 2.0,
+          "D_G": 1.0,
+          "D_N": 1.0,
+          "D_C": 30.0
+        },
+        "initial_conditions": [
+          0.02,
+          0.26,
+          0.02,
+          0.006
+        ],
+        "noise_sd": 0.3,
+        "noise_shared_across_species": true,
+        "domain_length": 45.0,
+        "n_points": 256,
+        "dt": 0.02,
+        "t_end": 1000.0,
+        "seed": 1,
+        "n_snapshots": 101
+      },
+      "runtime_s": 4.7279551670653746,
+      "warnings": [],
+      "steady_state": [
+        0.02153918587223764,
+        0.2646640604437211,
+        0.02153918587223764,
+        0.0057006483915984455
+      ],
+      "linear": {
+        "q_max": 0.781,
+        "sigma_max": 0.021650631170178236,
+        "wavelength_linear": 8.045051609704975,
+        "unstable_band": [
+          6.41141357875468,
+          10.117850736199012
+        ],
+        "H_GS": -7.98276865130221,
+        "H_NS": -1.6453501590054138,
+        "fastest_admissible_mode_k": 11,
+        "fastest_admissible_wavelength": 8.181818181818182
+      },
+      "summary": {
+        "n_peaks": 4,
+        "positions": [
+          9.228515625,
+          18.369140625,
+          27.509765625,
+          36.298828125
+        ],
+        "spacing_median": 9.140625,
+        "spacing_cv": 0.018366409900949288,
+        "boundary_maxima": [
+          "left",
+          "right"
+        ],
+        "spectral_mode": 10,
+        "spectral_wavelength": 9.0,
+        "rel_amplitude": 4.736043130449777,
+        "classification": "periodic"
+      },
+      "phase_correlations": {
+        "gdf5_mrna_vs_nog_mrna": 0.8872357810966521,
+        "gdf5_mrna_vs_psmad": -0.7109593110961443,
+        "free_gdf5_vs_psmad": 0.9999901291885874
+      },
+      "V1a_periodic": "PASS",
+      "V1b_phases": "PASS",
+      "V1c_wavelength_in_unstable_band": "PASS",
+      "V1c_ratio_to_linear": 1.1187000949929324,
+      "V1d_peak_count_vs_figure": {
+        "figure_derived_count": 6,
+        "simulated_interior_peaks": 4,
+        "boundary_maxima": [
+          "left",
+          "right"
+        ],
+        "status": "FAIL",
+        "precision": "figure-derived, low"
+      },
+      "result_sha256": "93095867f2d8c959f88de18226d723fbcaedcdf8653e11a46dbfaab49182cbfd"
+    },
+    "V4a_bitwise_repeatable": "PASS",
+    "V2": {
+      "mol": {
+        "summary": {
+          "n_peaks": 4,
+          "positions": [
+            9.931640625,
+            19.951171875,
+            29.970703125,
+            39.990234375
+          ],
+          "spacing_median": 10.01953125,
+          "spacing_cv": 0.0,
+          "boundary_maxima": [
+            "left"
+          ],
+          "spectral_mode": 9,
+          "spectral_wavelength": 10.0,
+          "rel_amplitude": 4.350934129180924,
+          "classification": "periodic"
+        },
+        "runtime_s": 0.21844170789700001,
+        "solver_info": {
+          "rtol": 1e-06,
+          "atol": 1e-09,
+          "nfev": 1309,
+          "njev": 27,
+          "nlu": 114
+        },
+        "warnings": []
+      },
+      "V2a_same_peak_count": "PASS",
+      "V2b_spacing_rel_diff": 0.08771929824561403,
+      "V2b_status": "FAIL",
+      "V2c_nrmse_by_dt": {
+        "0.02": 0.4733492392755153,
+        "0.01": 0.002754483470132422,
+        "0.005": 0.0017717252655240353
+      },
+      "V2c_status": "PASS",
+      "imex_peak_counts_by_dt": {
+        "0.02": 4,
+        "0.01": 4,
+        "0.005": 4
+      }
+    },
+    "V3": {
+      "summaries": {
+        "128": {
+          "n_peaks": 5,
+          "positions": [
+            4.74609375,
+            13.88671875,
+            22.67578125,
+            31.81640625,
+            40.60546875
+          ],
+          "spacing_median": 8.96484375,
+          "spacing_cv": 0.0196078431372549,
+          "boundary_maxima": [],
+          "spectral_mode": 10,
+          "spectral_wavelength": 9.0,
+          "rel_amplitude": 4.734983096156482,
+          "classification": "periodic"
+        },
+        "256": {
+          "n_peaks": 5,
+          "positions": [
+            4.482421875,
+            13.623046875,
+            22.763671875,
+            31.728515625,
+            40.517578125
+          ],
+          "spacing_median": 9.052734375,
+          "spacing_cv": 0.01617865751392878,
+          "boundary_maxima": [],
+          "spectral_mode": 10,
+          "spectral_wavelength": 9.0,
+          "rel_amplitude": 4.719790415620262,
+          "classification": "periodic"
+        },
+        "512": {
+          "n_peaks": 5,
+          "positions": [
+            4.5263671875,
+            13.4912109375,
+            22.4560546875,
+            31.5087890625,
+            40.4736328125
+          ],
+          "spacing_median": 8.96484375,
+          "spacing_cv": 0.004234843050290654,
+          "boundary_maxima": [],
+          "spectral_mode": 10,
+          "spectral_wavelength": 9.0,
+          "rel_amplitude": 4.706209709523347,
+          "classification": "periodic"
+        }
+      },
+      "spacing_change_256_vs_512": 0.00980392156862745,
+      "status": "PASS"
+    },
+    "V4b_seeds": [
+      {
+        "seed": 1,
+        "n_peaks": 4,
+        "spacing_median": 9.140625,
+        "spectral_wavelength": 9.0,
+        "class": "periodic",
+        "boundary_maxima": [
+          "left",
+          "right"
+        ]
+      },
+      {
+        "seed": 2,
+        "n_peaks": 4,
+        "spacing_median": 10.01953125,
+        "spectral_wavelength": 10.0,
+        "class": "periodic",
+        "boundary_maxima": [
+          "right"
+        ]
+      },
+      {
+        "seed": 3,
+        "n_peaks": 4,
+        "spacing_median": 10.01953125,
+        "spectral_wavelength": 10.0,
+        "class": "periodic",
+        "boundary_maxima": [
+          "right"
+        ]
+      },
+      {
+        "seed": 4,
+        "n_peaks": 4,
+        "spacing_median": 8.96484375,
+        "spectral_wavelength": 9.0,
+        "class": "periodic",
+        "boundary_maxima": [
+          "left",
+          "right"
+        ]
+      },
+      {
+        "seed": 5,
+        "n_peaks": 4,
+        "spacing_median": 10.01953125,
+        "spectral_wavelength": 10.0,
+        "class": "periodic",
+        "boundary_maxima": [
+          "right"
+        ]
+      },
+      {
+        "seed": 6,
+        "n_peaks": 5,
+        "spacing_median": 8.96484375,
+        "spectral_wavelength": 9.0,
+        "class": "periodic",
+        "boundary_maxima": []
+      },
+      {
+        "seed": 7,
+        "n_peaks": 4,
+        "spacing_median": 10.01953125,
+        "spectral_wavelength": 10.0,
+        "class": "periodic",
+        "boundary_maxima": [
+          "left"
+        ]
+      },
+      {
+        "seed": 8,
+        "n_peaks": 4,
+        "spacing_median": 8.96484375,
+        "spectral_wavelength": 9.0,
+        "class": "periodic",
+        "boundary_maxima": [
+          "left",
+          "right"
+        ]
+      },
+      {
+        "seed": 9,
+        "n_peaks": 4,
+        "spacing_median": 8.96484375,
+        "spectral_wavelength": 9.0,
+        "class": "periodic",
+        "boundary_maxima": [
+          "left",
+          "right"
+        ]
+      },
+      {
+        "seed": 10,
+        "n_peaks": 4,
+        "spacing_median": 10.01953125,
+        "spectral_wavelength": 10.0,
+        "class": "periodic",
+        "boundary_maxima": [
+          "left"
+        ]
+      }
+    ],
+    "V5": {
+      "runs": {
+        "baseline": {
+          "sim_spectral_wavelength": 9.23076923076923,
+          "sim_spacing_median": 9.375,
+          "n_peaks": 6,
+          "class": "periodic",
+          "linear_wavelength": 8.045051609704975,
+          "turing_unstable": true
+        },
+        "mu_N_x2": {
+          "sim_spectral_wavelength": 6.666666666666667,
+          "sim_spacing_median": 6.5625,
+          "n_peaks": 8,
+          "class": "absent",
+          "linear_wavelength": 6.897020095696582,
+          "turing_unstable": false
+        }
+      },
+      "status": "FAIL",
+      "note": "pre-registered gate; mu_N x2 from 6.7 is not the perturbation the paper reports (see V5b)"
+    },
+    "V5b_amendment": {
+      "runs": {
+        "mu_N=1": {
+          "sim_spectral_wavelength": 15.0,
+          "sim_spacing_median": 15.0,
+          "n_peaks": 4,
+          "class": "periodic",
+          "linear_wavelength": 17.35686548944637,
+          "turing_unstable": true
+        },
+        "mu_N=2": {
+          "sim_spectral_wavelength": 12.0,
+          "sim_spacing_median": 11.71875,
+          "n_peaks": 5,
+          "class": "periodic",
+          "linear_wavelength": 12.591553721802779,
+          "turing_unstable": true
+        },
+        "mu_N=4": {
+          "sim_spectral_wavelength": 9.23076923076923,
+          "sim_spacing_median": 9.375,
+          "n_peaks": 6,
+          "class": "periodic",
+          "linear_wavelength": 9.491216476102094,
+          "turing_unstable": true
+        },
+        "mu_N=5": {
+          "sim_spectral_wavelength": 9.23076923076923,
+          "sim_spacing_median": 9.375,
+          "n_peaks": 6,
+          "class": "periodic",
+          "linear_wavelength": 8.787671758293127,
+          "turing_unstable": true
+        },
+        "mu_N=6.7": {
+          "sim_spectral_wavelength": 9.23076923076923,
+          "sim_spacing_median": 9.375,
+          "n_peaks": 6,
+          "class": "periodic",
+          "linear_wavelength": 8.045051609704975,
+          "turing_unstable": true
+        }
+      },
+      "label": "POST-HOC amendment, not pre-registered",
+      "S7B_1_vs_5": "PASS",
+      "Fig5B_2_vs_4_static_analogue": "PASS"
+    },
+    "S1_dt_sensitivity": {
+      "label": "POST-HOC descriptive, prompted by V2b",
+      "rows": [
+        {
+          "seed": 1,
+          "dt=0.02": {
+            "n_peaks": 4,
+            "spectral_wavelength": 9.0
+          },
+          "dt=0.01": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          },
+          "dt=0.005": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          }
+        },
+        {
+          "seed": 2,
+          "dt=0.02": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          },
+          "dt=0.01": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          },
+          "dt=0.005": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          }
+        },
+        {
+          "seed": 3,
+          "dt=0.02": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          },
+          "dt=0.01": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          },
+          "dt=0.005": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          }
+        },
+        {
+          "seed": 4,
+          "dt=0.02": {
+            "n_peaks": 4,
+            "spectral_wavelength": 9.0
+          },
+          "dt=0.01": {
+            "n_peaks": 4,
+            "spectral_wavelength": 9.0
+          },
+          "dt=0.005": {
+            "n_peaks": 4,
+            "spectral_wavelength": 9.0
+          }
+        },
+        {
+          "seed": 5,
+          "dt=0.02": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          },
+          "dt=0.01": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          },
+          "dt=0.005": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          }
+        },
+        {
+          "seed": 6,
+          "dt=0.02": {
+            "n_peaks": 5,
+            "spectral_wavelength": 9.0
+          },
+          "dt=0.01": {
+            "n_peaks": 5,
+            "spectral_wavelength": 9.0
+          },
+          "dt=0.005": {
+            "n_peaks": 5,
+            "spectral_wavelength": 9.0
+          }
+        },
+        {
+          "seed": 7,
+          "dt=0.02": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          },
+          "dt=0.01": {
+            "n_peaks": 5,
+            "spectral_wavelength": 9.0
+          },
+          "dt=0.005": {
+            "n_peaks": 5,
+            "spectral_wavelength": 9.0
+          }
+        },
+        {
+          "seed": 8,
+          "dt=0.02": {
+            "n_peaks": 4,
+            "spectral_wavelength": 9.0
+          },
+          "dt=0.01": {
+            "n_peaks": 4,
+            "spectral_wavelength": 9.0
+          },
+          "dt=0.005": {
+            "n_peaks": 4,
+            "spectral_wavelength": 9.0
+          }
+        },
+        {
+          "seed": 9,
+          "dt=0.02": {
+            "n_peaks": 4,
+            "spectral_wavelength": 9.0
+          },
+          "dt=0.01": {
+            "n_peaks": 4,
+            "spectral_wavelength": 9.0
+          },
+          "dt=0.005": {
+            "n_peaks": 4,
+            "spectral_wavelength": 9.0
+          }
+        },
+        {
+          "seed": 10,
+          "dt=0.02": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          },
+          "dt=0.01": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          },
+          "dt=0.005": {
+            "n_peaks": 4,
+            "spectral_wavelength": 10.0
+          }
+        }
+      ]
+    },
+    "V6": {
+      "figS2c_slow_nog": {
+        "summary": {
+          "n_peaks": 3,
+          "positions": [
+            44.921875,
+            92.578125,
+            144.921875
+          ],
+          "spacing_median": 50.0,
+          "spacing_cv": 0.046875,
+          "boundary_maxima": [
+            "left",
+            "right"
+          ],
+          "spectral_mode": 8,
+          "spectral_wavelength": 50.0,
+          "rel_amplitude": 6.217905007835427,
+          "classification": "periodic"
+        },
+        "warnings": [
+          "negative concentration first seen at t=0.01 (min=-4.097e-05); not clipped"
+        ],
+        "runtime_s": 5.936203874996863,
+        "linear": {
+          "turing_unstable": true,
+          "sigma_max": 0.01993468779849694,
+          "wavelength_linear": 50.26548245743669,
+          "H_NS": -1.7712235361190212
+        },
+        "status": "PASS"
+      },
+      "figS2c_equal_diffusion": {
+        "summary": {
+          "n_peaks": 6,
+          "positions": [
+            2.724609375,
+            5.009765625,
+            7.236328125,
+            9.462890625,
+            11.689453125,
+            13.916015625
+          ],
+          "spacing_median": 2.2265625,
+          "spacing_cv": 0.010471204188481676,
+          "boundary_maxima": [],
+          "spectral_mode": 13,
+          "spectral_wavelength": 2.3076923076923075,
+          "rel_amplitude": 3.942633293284337e-12,
+          "classification": "absent"
+        },
+        "warnings": [],
+        "runtime_s": 11.761980874929577,
+        "linear": {
+          "turing_unstable": false,
+          "sigma_max": -0.02328998139351638,
+          "wavelength_linear": 2.220206822324942,
+          "H_NS": -7.122251290934141
+        },
+        "status": "FAIL",
+        "noise_probe": [
+          {
+            "noise_sd": 0.01,
+            "class": "absent",
+            "n_peaks": 7,
+            "rel_amplitude": 2.2795050751090382e-12
+          },
+          {
+            "noise_sd": 0.1,
+            "class": "absent",
+            "n_peaks": 7,
+            "rel_amplitude": 2.3152668534039588e-12
+          },
+          {
+            "noise_sd": 0.3,
+            "class": "absent",
+            "n_peaks": 6,
+            "rel_amplitude": 3.942633293284337e-12
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "study_id": "study_v1",
+  "frozen": "2026-12-04",
+  "protocol": "docs/study_protocol.md",
+  "baseline_preset": "fig5b_reference",
+  "baseline_overrides": {
+    "dt": 0.01
+  },
+  "h": 0.4296875,
+  "q1": {
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "multipliers": [
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "factors": [
+      "mu_N",
+      "rho_N",
+      "D_C",
+      "k_off",
+      "v_fixed_T",
+      "T_fixed_v",
+      "patterning_zone",
+      "fraction_tip"
+    ],
+    "level_overrides": {
+      "fraction_tip": [
+        0.4,
+        0.6,
+        0.8,
+        0.9,
+        1.0
+      ]
+    }
+  },
+  "q2": {
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "v": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "T_grow": [
+      54,
+      72,
+      90,
+      108,
+      126,
+      144
+    ]
+  }
+}

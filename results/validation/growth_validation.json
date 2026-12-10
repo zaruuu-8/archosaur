@@ -1,0 +1,2503 @@
+{
+  "protocol": "docs/validation_protocol.md Amendment A1 (frozen 2026-12-04)",
+  "archosaur_version": "0.1.0",
+  "reference_scripts_commit": "5f3341daccfe16d062ec851ddacecc1b725c55d0",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "machine": "arm64"
+  },
+  "created": "2026-12-04T22:21:02+0100",
+  "V7_primary_published_dt": {
+    "dt": 0.02,
+    "counts_by_seed": {
+      "fig5b_reference": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fig5b_faster_growth": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "fig5b_longer_duration": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "fig5b_shorter_wavelength": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "modal": {
+      "fig5b_reference": 3,
+      "fig5b_faster_growth": 4,
+      "fig5b_longer_duration": 4,
+      "fig5b_shorter_wavelength": 4
+    },
+    "committed_counts_by_seed": {
+      "fig5b_reference": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fig5b_faster_growth": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fig5b_longer_duration": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fig5b_shorter_wavelength": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "failed": [],
+    "variants": {
+      "fig5b_faster_growth": {
+        "modal_difference": 1,
+        "status": "PASS",
+        "paired_differences": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "fraction_seeds_plus_one": 1.0,
+        "figure_derived": "3 -> 4"
+      },
+      "fig5b_longer_duration": {
+        "modal_difference": 1,
+        "status": "PASS",
+        "paired_differences": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "fraction_seeds_plus_one": 1.0,
+        "figure_derived": "3 -> 4"
+      },
+      "fig5b_shorter_wavelength": {
+        "modal_difference": 1,
+        "status": "PASS",
+        "paired_differences": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "fraction_seeds_plus_one": 1.0,
+        "figure_derived": "3 -> 4"
+      }
+    },
+    "status": "PASS"
+  },
+  "V7_robustness_dt_0.01": {
+    "dt": 0.01,
+    "counts_by_seed": {
+      "fig5b_reference": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fig5b_faster_growth": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "fig5b_longer_duration": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "fig5b_shorter_wavelength": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "modal": {
+      "fig5b_reference": 3,
+      "fig5b_faster_growth": 4,
+      "fig5b_longer_duration": 4,
+      "fig5b_shorter_wavelength": 4
+    },
+    "committed_counts_by_seed": {
+      "fig5b_reference": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fig5b_faster_growth": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fig5b_longer_duration": [
+        4,
+        3,
+        3,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3
+      ],
+      "fig5b_shorter_wavelength": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "failed": [],
+    "variants": {
+      "fig5b_faster_growth": {
+        "modal_difference": 1,
+        "status": "PASS",
+        "paired_differences": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "fraction_seeds_plus_one": 1.0,
+        "figure_derived": "3 -> 4"
+      },
+      "fig5b_longer_duration": {
+        "modal_difference": 1,
+        "status": "PASS",
+        "paired_differences": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "fraction_seeds_plus_one": 1.0,
+        "figure_derived": "3 -> 4"
+      },
+      "fig5b_shorter_wavelength": {
+        "modal_difference": 1,
+        "status": "PASS",
+        "paired_differences": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "fraction_seeds_plus_one": 1.0,
+        "figure_derived": "3 -> 4"
+      }
+    },
+    "status": "PASS"
+  },
+  "V7_runs": [
+    {
+      "preset": "fig5b_reference",
+      "seed": 1,
+      "dt": 0.02,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        24.27734375,
+        38.88671875
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.609375,
+      "spacing_cv": 0.0,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.387006292003207,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 2,
+      "dt": 0.02,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        24.27734375,
+        38.88671875
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.609375,
+      "spacing_cv": 0.0,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4568703749682754,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 3,
+      "dt": 0.02,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        24.27734375,
+        38.88671875
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.609375,
+      "spacing_cv": 0.0,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.3494697090936825,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 4,
+      "dt": 0.02,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        24.27734375,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.3191961660049856,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 5,
+      "dt": 0.02,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        24.27734375,
+        38.88671875
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.609375,
+      "spacing_cv": 0.0,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4523582920664921,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 6,
+      "dt": 0.02,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        24.27734375,
+        38.88671875
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.609375,
+      "spacing_cv": 0.0,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4166839169338346,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 7,
+      "dt": 0.02,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        24.27734375,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.8077611669432372,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 8,
+      "dt": 0.02,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        24.27734375,
+        38.88671875
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.609375,
+      "spacing_cv": 0.0,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4877862500725314,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 9,
+      "dt": 0.02,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        24.27734375,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.5919552079867572,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 10,
+      "dt": 0.02,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        24.27734375,
+        38.88671875
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.609375,
+      "spacing_cv": 0.0,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.6085578750353307,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 1,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        9.90234375,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.028155054514749173,
+      "final_length": 63.984375,
+      "end_time": 141.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        110.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4868297909852117,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 2,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 141.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        110.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.611749541014433,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 3,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 141.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        110.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.505648666061461,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 4,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        9.90234375,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.028155054514749173,
+      "final_length": 63.984375,
+      "end_time": 141.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        110.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.495220375014469,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 5,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        9.90234375,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.028155054514749173,
+      "final_length": 63.984375,
+      "end_time": 141.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        110.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4144402500241995,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 6,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 141.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        110.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4989421250065789,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 7,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        9.90234375,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.028155054514749173,
+      "final_length": 63.984375,
+      "end_time": 141.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        110.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.498589374939911,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 8,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 141.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        110.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.6562037919647992,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 9,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        9.90234375,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.028155054514749173,
+      "final_length": 63.984375,
+      "end_time": 141.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        110.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.505318499985151,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 10,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 141.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        110.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.5381844589719549,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 1,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 158.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0,
+        151.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.7523397920886055,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 2,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 158.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0,
+        151.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.7546115000732243,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 3,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 158.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0,
+        151.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.7699081659084186,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 4,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 158.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0,
+        151.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.757230959017761,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 5,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 158.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0,
+        151.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.7561783340061083,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 6,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        40.37109375,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.043507644032255134,
+      "final_length": 63.984375,
+      "end_time": 158.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0,
+        151.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.7546667919959873,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 7,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 158.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0,
+        151.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.7588663330534473,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 8,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        40.37109375,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.043507644032255134,
+      "final_length": 63.984375,
+      "end_time": 158.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0,
+        151.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.7946492499904707,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 9,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 158.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0,
+        151.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.7274158750660717,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 10,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 158.8,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0,
+        151.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.981716625043191,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 1,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.035802874996787214,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4693340419325978,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 2,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        42.32421875
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.017677669529663688,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4637799999909475,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 3,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        42.32421875
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.017677669529663688,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4493865830590948,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 4,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.035802874996787214,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4555277499603108,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 5,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        9.23828125,
+        20.41015625,
+        31.58203125,
+        42.75390625
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.171875,
+      "spacing_cv": 0.0,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        82.0,
+        106.0,
+        131.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4215372080216184,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 6,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        42.32421875
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.017677669529663688,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.458934040972963,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 7,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.035802874996787214,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4394741249270737,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 8,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        10.09765625,
+        20.83984375,
+        32.44140625,
+        43.18359375
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 10.7421875,
+      "spacing_cv": 0.03673281980189857,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        108.0,
+        133.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.507756166975014,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 9,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.035802874996787214,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.4792457500007004,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 10,
+      "dt": 0.02,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.035802874996787214,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 1.505153291975148,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 1,
+      "dt": 0.01,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        23.84765625,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.018401916953735,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 2,
+      "dt": 0.01,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        23.84765625,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.9947120420401916,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 3,
+      "dt": 0.01,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        23.84765625,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.11516837507952,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 4,
+      "dt": 0.01,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        23.84765625,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.812423708033748,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 5,
+      "dt": 0.01,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        23.84765625,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.8960085419239476,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 6,
+      "dt": 0.01,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        23.84765625,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.004984459024854,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 7,
+      "dt": 0.01,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        23.84765625,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.9182837910484523,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 8,
+      "dt": 0.01,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        23.84765625,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.0217804580461234,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 9,
+      "dt": 0.01,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        23.84765625,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.8652734169736505,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_reference",
+      "seed": 10,
+      "dt": 0.01,
+      "band_count": 3,
+      "band_positions": [
+        9.66796875,
+        23.84765625,
+        38.45703125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.39453125,
+      "spacing_cv": 0.014925373134328358,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        119.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.2867857080418617,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 1,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 140.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        109.0,
+        136.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.163182624964975,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 2,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 140.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        109.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.114948833012022,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 3,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 140.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        109.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.18108162493445,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 4,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 140.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        82.0,
+        109.0,
+        136.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.1952365409815684,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 5,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 140.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        109.0,
+        136.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.1240788749419153,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 6,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 140.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        109.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.1278340000426397,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 7,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 140.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        82.0,
+        109.0,
+        136.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.1998055409640074,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 8,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 140.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        110.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.1023336660582572,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 9,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 140.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        82.0,
+        109.0,
+        136.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.3356493749888614,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_faster_growth",
+      "seed": 10,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 140.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        109.0,
+        137.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.1962919580983,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 1,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        53.57421875
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.03327561323230811,
+      "final_length": 63.984375,
+      "end_time": 157.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        118.0,
+        150.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.3437903330195695,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 2,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 157.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        118.0,
+        150.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.3628272080095485,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 3,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 157.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        118.0,
+        150.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.38885637500789,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 4,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        24.62890625,
+        39.86328125,
+        53.57421875
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 14.21875,
+      "spacing_cv": 0.04401949866792872,
+      "final_length": 63.984375,
+      "end_time": 157.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        118.0,
+        150.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.5224486669758335,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 5,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        53.57421875
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.03327561323230811,
+      "final_length": 63.984375,
+      "end_time": 157.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        118.0,
+        150.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.4324431670829654,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 6,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 157.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        118.0,
+        150.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.2767518339678645,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 7,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        53.57421875
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.03327561323230811,
+      "final_length": 63.984375,
+      "end_time": 157.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        118.0,
+        150.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.374354916973971,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 8,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 157.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        118.0,
+        150.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.28261500003282,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 9,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        53.57421875
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.03327561323230811,
+      "final_length": 63.984375,
+      "end_time": 157.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        118.0,
+        150.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.417062583961524,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_longer_duration",
+      "seed": 10,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.41015625,
+        25.13671875,
+        39.86328125,
+        54.08203125
+      ],
+      "committed_band_count": 3,
+      "spacing_median": 14.7265625,
+      "spacing_cv": 0.01644434374852436,
+      "final_length": 63.984375,
+      "end_time": 157.95000000000002,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        87.0,
+        118.0,
+        150.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 3.7072491250000894,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 1,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.035802874996787214,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.879976416938007,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 2,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.035802874996787214,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.939026959007606,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 3,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.035802874996787214,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.9054946249816567,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 4,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        30.72265625,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.171875,
+      "spacing_cv": 0.01790143749839361,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.904418959049508,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 5,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        9.23828125,
+        19.98046875,
+        31.58203125,
+        42.75390625
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.171875,
+      "spacing_cv": 0.03140371465106639,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        81.0,
+        106.0,
+        131.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.870857958914712,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 6,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.035802874996787214,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.92905883397907,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 7,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        30.72265625,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.171875,
+      "spacing_cv": 0.01790143749839361,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.9463825419079512,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 8,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        10.09765625,
+        20.83984375,
+        32.44140625,
+        43.18359375
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 10.7421875,
+      "spacing_cv": 0.03673281980189857,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        83.0,
+        108.0,
+        133.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.8486881660064682,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 9,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.035802874996787214,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.5302009580191225,
+      "warnings": []
+    },
+    {
+      "preset": "fig5b_shorter_wavelength",
+      "seed": 10,
+      "dt": 0.01,
+      "band_count": 4,
+      "band_positions": [
+        7.94921875,
+        19.55078125,
+        31.15234375,
+        41.89453125
+      ],
+      "committed_band_count": 4,
+      "spacing_median": 11.6015625,
+      "spacing_cv": 0.035802874996787214,
+      "final_length": 54.140625,
+      "end_time": 139.64000000000001,
+      "classification": "periodic",
+      "onset_times": [
+        0.0,
+        80.0,
+        105.0,
+        130.0
+      ],
+      "stop_reason": "tip reached box end",
+      "runtime_s": 2.0989642499480397,
+      "warnings": []
+    }
+  ],
+  "V8": {
+    "fig4_reference3": {
+      "band_count": 3,
+      "mean_F_G": 0.008507496745363267,
+      "cv_F_G": 1.526538733723444,
+      "classification": "periodic",
+      "runtime_s": 0.4258153330301866,
+      "warnings": [],
+      "final_length": 44.296875
+    },
+    "fig4e_gdf5_signalling_null": {
+      "band_count": 0,
+      "mean_F_G": 1.0,
+      "cv_F_G": 0.0,
+      "classification": "absent",
+      "runtime_s": 4.22300408303272,
+      "warnings": [],
+      "final_length": 44.296875
+    },
+    "fig4f_nog_null": {
+      "band_count": 0,
+      "mean_F_G": 0.0008680276701568934,
+      "cv_F_G": 0.6059817123956386,
+      "classification": "irregular",
+      "runtime_s": 0.42654604197014123,
+      "warnings": [
+        "negative concentration inside digit first seen at t~74 (min=-4.889e-35); not clipped"
+      ],
+      "final_length": 44.296875
+    },
+    "V8a": "PASS",
+    "V8b": "PASS",
+    "V8c": "PASS"
+  },
+  "total_runtime_s": 32.0899010830326
+}

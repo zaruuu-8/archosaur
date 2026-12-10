@@ -1,0 +1,324 @@
+{
+  "schema_version": "1",
+  "access_date": "2026-12-04",
+  "sources": [
+    {
+      "source_id": "S-01",
+      "citation": "Grall E, Feregrino C, Fischer S, De Courten A, Sacher F, Hiscock TW, Tschopp P (2024) Self-organized BMP signaling dynamics underlie the development and evolution of digit segmentation patterns in birds and mammals. PNAS 121(2):e2304470121",
+      "doi": "10.1073/pnas.2304470121",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10786279/",
+      "species": [
+        "Gallus gallus",
+        "Mus musculus"
+      ],
+      "tissue": "developing autopod digits (chicken hindlimb digit III/IV; mouse digit 2)",
+      "developmental_stage": "chicken HH27-HH40 (128-336 h); HH29 scRNA-seq; mouse E13.5",
+      "claim_types": [
+        "model formulation",
+        "in vivo expression pattern",
+        "perturbation phenotype",
+        "growth morphometrics"
+      ],
+      "license": "CC BY 4.0 (Fig. 4 panels marked reprinted with permission are excluded)",
+      "verification": "verified",
+      "limitations": "Model is 1D and non-dimensional; authors state the growth formulation is highly simplified.",
+      "used_as": "scientific authority for model assumptions and figure-level benchmarks"
+    },
+    {
+      "source_id": "S-02",
+      "citation": "SI Appendix to S-01",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/10786279/bin/pnas.2304470121.sapp.pdf",
+      "sha256": "4a5660b94ab939eecd3d75c9260bd161203168f5b1239662574998ed7f4748be",
+      "bytes": 3147535,
+      "license": "CC BY 4.0 (as part of S-01); not redistributed",
+      "verification": "verified (text extraction lost some symbols; see SCIENTIFIC_SPEC.md)",
+      "locators": [
+        "Theory Supplement S1 Eqs. 1-4",
+        "S2 Eqs. 5-18",
+        "S3 Eqs. 20-21 and growth/PFR formulation",
+        "Fig. S2",
+        "Fig. S4",
+        "Fig. S7"
+      ]
+    },
+    {
+      "source_id": "S-03",
+      "citation": "Hiscock TW. bmp_turing_joint_patterning (MATLAB scripts accompanying S-01)",
+      "url": "https://github.com/twhiscock/bmp_turing_joint_patterning",
+      "commit": "5f3341daccfe16d062ec851ddacecc1b725c55d0",
+      "license": "none (all rights reserved by default)",
+      "verification": "verified; read locally outside the repository, not executed (no MATLAB/Octave)",
+      "used_as": "parameter values and algorithm structure (facts), cited per preset; no code copied or translated"
+    },
+    {
+      "source_id": "S-04",
+      "citation": "GEO GSE130439; Feregrino C et al. (2019) BMC Genomics 20:401",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130439",
+      "species": [
+        "Gallus gallus"
+      ],
+      "developmental_stage": "HH25, HH29, HH31",
+      "assay": "droplet scRNA-seq; processed UMI matrices (GSE130439_RAW.tar, 27.3 MB)",
+      "license": "not reviewed",
+      "verification": "metadata verified; data not downloaded",
+      "used_as": "optional, not used"
+    },
+    {
+      "source_id": "S-05",
+      "citation": "Bhullar B-AS, Morris ZS, Sefton EM, Tok A, Tokita M, Namkoong B, Camacho J, Burnham DA, Abzhanov A (2015) A molecular mechanism for the origin of a key evolutionary innovation, the bird beak and palate, revealed by an integrative approach to major transitions in vertebrate history. Evolution 69(7):1665-1677",
+      "doi": "10.1111/evo.12684",
+      "url": "https://doi.org/10.1111/evo.12684",
+      "verification": "abstract and bibliographic record (Europe PMC); full text not read",
+      "license": "publisher licence; not open access; nothing reused",
+      "used_as": "Science vs Fiction: altering developmental signalling in chicken embryos",
+      "limitations": "Experimental reconstruction in one living species; supports a mechanism, not the historical sequence.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-06",
+      "citation": "Kjær KH, Winther Pedersen M, De Sanctis B, et al. (2022) A 2-million-year-old ecosystem in Greenland uncovered by environmental DNA. Nature 612:283-291",
+      "doi": "10.1038/s41586-022-05453-y",
+      "url": "https://doi.org/10.1038/s41586-022-05453-y",
+      "pmcid": "PMC9729109",
+      "verification": "abstract (Europe PMC)",
+      "license": "CC BY 4.0 (PMC open access)",
+      "used_as": "Science vs Fiction: oldest DNA record, about 2 Myr",
+      "limitations": "Environmental DNA from sediment, not from bone or a single organism.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-07",
+      "citation": "Allentoft ME, Collins M, Harker D, et al. (2012) The half-life of DNA in bone: measuring decay kinetics in 158 dated fossils. Proc R Soc B 279:4724-4733",
+      "doi": "10.1098/rspb.2012.1745",
+      "url": "https://doi.org/10.1098/rspb.2012.1745",
+      "pmcid": "PMC3497090",
+      "verification": "abstract (Europe PMC)",
+      "license": "PMC open access",
+      "used_as": "Science vs Fiction: DNA decay in bone",
+      "limitations": "Moa bones from one region and burial temperature; the rate is not universal.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-08",
+      "citation": "Rauhut OWM, Foth C, Tischlinger H (2018) The oldest Archaeopteryx (Theropoda: Avialiae): a new specimen from the Kimmeridgian/Tithonian boundary of Schamhaupten, Bavaria. PeerJ 6:e4191",
+      "doi": "10.7717/peerj.4191",
+      "url": "https://doi.org/10.7717/peerj.4191",
+      "pmcid": "PMC5788062",
+      "verification": "full text read (Europe PMC XML)",
+      "license": "CC BY 4.0",
+      "used_as": "Atlas: Archaeopteryx age, pes formula, feather preservation of the 12th specimen",
+      "limitations": "Describes one specimen; compares it with others.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-09",
+      "citation": "de Bakker MAG, van der Vos W, de Jager K, et al. (2021) Selection on phalanx development in the evolution of the bird wing. Mol Biol Evol 38(10):4222-4237",
+      "doi": "10.1093/molbev/msab150",
+      "url": "https://doi.org/10.1093/molbev/msab150",
+      "pmcid": "PMC8476175",
+      "verification": "full text read (Europe PMC XML)",
+      "license": "CC BY 4.0",
+      "used_as": "Atlas: wing digit identity debate; Archaeopteryx manual formula (citing S-08)",
+      "limitations": "Argues one side (phalanx loss without frame shift) of an open debate.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-10",
+      "citation": "de Bakker MAG, Nurhidayat L, Dijkerman AK, et al. (2025) Changes in evolutionary developmental control points in the amniote limb may explain hyperphalangy. Mol Biol Evol 42:msaf113",
+      "doi": "10.1093/molbev/msaf113",
+      "url": "https://doi.org/10.1093/molbev/msaf113",
+      "pmcid": "PMC12164292",
+      "verification": "full text read (Europe PMC XML)",
+      "license": "CC BY 4.0",
+      "used_as": "Atlas: crocodilian digit and claw pattern; ancestral amniote phalangeal formula",
+      "limitations": "Crocodilians examined: Caiman latirostris, Osteolaemus tetraspis, Crocodylus niloticus (not Alligator).",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-11",
+      "citation": "Turner AH, Makovicky PJ, Norell MA (2007) Feather quill knobs in the dinosaur Velociraptor. Science 317:1721",
+      "doi": "10.1126/science.1145076",
+      "url": "https://doi.org/10.1126/science.1145076",
+      "verification": "abstract (Europe PMC)",
+      "license": "publisher licence; nothing reused",
+      "used_as": "Atlas: Velociraptor feather evidence",
+      "limitations": "One forearm; feathers inferred from bone attachment sites, not preserved.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-12",
+      "citation": "Apesteguía S, Smith ND, Juárez Valieri R, Makovicky PJ (2016) An unusual new theropod with a didactyl manus from the Upper Cretaceous of Patagonia, Argentina. PLoS One 11:e0157793",
+      "doi": "10.1371/journal.pone.0157793",
+      "url": "https://doi.org/10.1371/journal.pone.0157793",
+      "pmcid": "PMC4943716",
+      "verification": "full text read (Europe PMC XML)",
+      "license": "CC BY 4.0",
+      "used_as": "Atlas: tyrannosaurid two-fingered hand",
+      "limitations": "States the condition for tyrannosaurids in a comparison; not a Tyrannosaurus description.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-13",
+      "citation": "King JL, Sipla JS, Georgi JA, Balanoff AM, Neenan JM (2020) The endocranium and trophic ecology of Velociraptor mongoliensis. J Anat 237:861-869",
+      "doi": "10.1111/joa.13253",
+      "url": "https://doi.org/10.1111/joa.13253",
+      "pmcid": "PMC7542195",
+      "verification": "full text read (Europe PMC XML)",
+      "license": "CC BY 4.0",
+      "used_as": "Atlas: Velociraptor formation (Djadokhta, Mongolia)",
+      "limitations": "Single specimen IGM 100/976.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-14",
+      "citation": "Wagner GP, Gauthier JA (1999) 1,2,3 = 2,3,4: a solution to the problem of the homology of the digits in the avian hand. PNAS 96:5111-5116",
+      "doi": "10.1073/pnas.96.9.5111",
+      "url": "https://doi.org/10.1073/pnas.96.9.5111",
+      "pmcid": "PMC21825",
+      "verification": "bibliographic record; position as summarised in S-09",
+      "license": "PMC open access",
+      "used_as": "Atlas: frame-shift hypothesis",
+      "limitations": "Position cited through S-09; full text not read here.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-15",
+      "citation": "Tamura K, Nomura N, Seki R, Yonei-Tamura S, Yokoyama H (2011) Embryological evidence identifies wing digits in birds as digits 1, 2, and 3. Science 331:753-757",
+      "doi": "10.1126/science.1198229",
+      "url": "https://doi.org/10.1126/science.1198229",
+      "verification": "bibliographic record and abstract summary (PubMed)",
+      "license": "publisher licence",
+      "used_as": "Atlas: alternative wing-digit identity",
+      "limitations": "Full text not read here.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-16",
+      "citation": "Foth C, Tischlinger H, Rauhut OWM (2014) New specimen of Archaeopteryx provides insights into the evolution of pennaceous feathers. Nature 511:79-82",
+      "doi": "10.1038/nature13467",
+      "url": "https://doi.org/10.1038/nature13467",
+      "verification": "bibliographic record (title, via S-08 reference list)",
+      "license": "publisher licence",
+      "used_as": "Atlas: feathers preserved in Archaeopteryx",
+      "limitations": "Only the title-level claim is used.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-17",
+      "citation": "Barta DE, Nesbitt SJ, Norell MA (2018) The evolution of the manus of early theropod dinosaurs is characterized by high inter- and intraspecific variation. J Anat 232:80-104",
+      "doi": "10.1111/joa.12719",
+      "url": "https://doi.org/10.1111/joa.12719",
+      "pmcid": "PMC5735062",
+      "verification": "full text read (Europe PMC XML)",
+      "license": "CC BY 4.0",
+      "used_as": "Atlas: Allosaurus carpal fusion (citing Madsen 1976)",
+      "limitations": "Secondary report of Madsen (1976).",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-18",
+      "citation": "Paleobiology Database (PBDB), taxa/single and taxa/list (all_parents) for the six atlas taxa; snapshot sources/pbdb_snapshot.json",
+      "url": "https://paleobiodb.org",
+      "verification": "data retrieved by scripts/fetch_pbdb.py",
+      "license": "CC BY 4.0",
+      "used_as": "Atlas: classification lineage and occurrence-based time ranges",
+      "limitations": "Ranges bound recorded occurrences, including doubtful referrals; classification is one database's opinion.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "source_id": "S-19",
+      "citation": "Bell PR, Campione NE, Persons WS, Currie PJ, Larson PL, Tanke DH, Bakker RT (2017) Tyrannosauroid integument reveals conflicting patterns of gigantism and feather evolution. Biol Lett 13(6):20170092",
+      "doi": "10.1098/rsbl.2017.0092",
+      "url": "https://doi.org/10.1098/rsbl.2017.0092",
+      "pmcid": "PMC5493735",
+      "verification": "abstract (PubMed); full text not available to this project",
+      "license": "publisher licence; nothing reused",
+      "used_as": "Atlas: Tyrannosaurus skin",
+      "limitations": "Skin patches from a few specimens; the abstract does not describe the whole body.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "source_id": "S-20",
+      "citation": "Bishop PJ (2019) Testing the function of dromaeosaurid (Dinosauria, Theropoda) 'sickle claws' through musculoskeletal modelling and optimization. PeerJ 7:e7577",
+      "doi": "10.7717/peerj.7577",
+      "url": "https://doi.org/10.7717/peerj.7577",
+      "pmcid": "PMC6717499",
+      "verification": "full text read (Europe PMC XML)",
+      "license": "CC BY 4.0",
+      "used_as": "Atlas: enlarged digit II claw in eudromaeosaurs including Velociraptor",
+      "limitations": "Statement made for eudromaeosaurs as a group in the Introduction.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "source_id": "S-21",
+      "citation": "Fowler DW, Freedman EA, Scannella JB, Kambic RE (2011) The predatory ecology of Deinonychus and the origin of flapping in birds. PLoS One 6(12):e28964",
+      "doi": "10.1371/journal.pone.0028964",
+      "url": "https://doi.org/10.1371/journal.pone.0028964",
+      "pmcid": "PMC3237572",
+      "verification": "full text read (Europe PMC XML)",
+      "license": "CC BY 4.0",
+      "used_as": "Atlas: Velociraptor short robust metatarsus; arctometatarsalian foot in tyrannosaurids",
+      "limitations": "Comparative statements; tyrannosaurids treated as a group.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "source_id": "S-22",
+      "citation": "Ullmann PV, Macauley K, Ash RD, Shoup B, Scannella JB (2021) Taphonomic and diagenetic pathways to protein preservation, Part I: the case of Tyrannosaurus rex specimen MOR 1125. Biology (Basel) 10(11):1193",
+      "doi": "10.3390/biology10111193",
+      "url": "https://doi.org/10.3390/biology10111193",
+      "pmcid": "PMC8614911",
+      "verification": "full text read (Europe PMC XML)",
+      "license": "CC BY 4.0",
+      "used_as": "Atlas: T. rex specimen from the Maastrichtian Hell Creek Formation",
+      "limitations": "One specimen and formation; not a full stratigraphic range of the species.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "source_id": "S-23",
+      "citation": "Drumheller SK, McHugh JB, Kane M, Riedel A, D'Amore DC (2020) High frequencies of theropod bite marks provide evidence for feeding, scavenging, and possible cannibalism in a stressed Late Jurassic ecosystem. PLoS One 15(5):e0233115",
+      "doi": "10.1371/journal.pone.0233115",
+      "url": "https://doi.org/10.1371/journal.pone.0233115",
+      "pmcid": "PMC7252595",
+      "verification": "full text read (Europe PMC XML)",
+      "license": "CC BY 4.0",
+      "used_as": "Atlas: Allosaurus at the Mygatt-Moore Quarry, Morrison Formation, dated 152.18 ± 0.29 Ma",
+      "limitations": "One quarry's radiometric age, not the genus' full range.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "source_id": "S-24",
+      "citation": "Hendrickx C, Bell PR, Pittman M, et al. (2022) Morphology and distribution of scales, dermal ossifications, and other non-feather integumentary structures in non-avialan theropod dinosaurs. Biol Rev 97(3):960-1004",
+      "doi": "10.1111/brv.12829",
+      "url": "https://doi.org/10.1111/brv.12829",
+      "verification": "abstract (Europe PMC)",
+      "license": "publisher licence; nothing reused",
+      "used_as": "Atlas: scaly skin confirmed in Allosaurus and Tyrannosaurus",
+      "limitations": "Review; preserved skin is limited on most specimens (stated in the abstract).",
+      "accessed": "2026-12-09"
+    },
+    {
+      "source_id": "S-25",
+      "citation": "Bindellini G, Moscarella A, Makovicky P, Manucci F, Romano M (2025) Velociraptor: the state of the art 100 years after the discovery of this iconic dinosaur. Ital J Geosci 144(3):460-486",
+      "doi": "10.3301/IJG.2025.22",
+      "url": "https://doi.org/10.3301/IJG.2025.22",
+      "verification": "about half of the HTML full text read (Systematic palaeontology, Introduction, Postcranium); rest not read",
+      "license": "open access (licence wording not confirmed); nothing reused",
+      "used_as": "Atlas: Velociraptor hand, foot, type horizon",
+      "limitations": "Review article; quotes taken only from the parts that were read.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "source_id": "S-26",
+      "citation": "Madsen JH Jr (1976) Allosaurus fragilis: a revised osteology. Utah Geological and Mineral Survey Bulletin 109",
+      "doi": null,
+      "url": "https://ugspub.nr.utah.gov/publications/bulletins/B-109.pdf",
+      "archived_copy": "https://web.archive.org/web/20260324193904/https://ugspub.nr.utah.gov/publications/bulletins/B-109.pdf",
+      "sha256": "6eb0c428d99955c63fbf50fdb36f2372021703baf174cba8b68937f8b9e7bfb6",
+      "verification": "full text, read in the relevant sections (Manus, Pes); text extracted from the PDF",
+      "license": "free download from the Utah Geological Survey; no licence stated; nothing reused",
+      "used_as": "Atlas: Allosaurus hand and foot digits and phalangeal formulas",
+      "limitations": "Based on Cleveland-Lloyd Dinosaur Quarry material. The author is unsure of the identity and placement of the proximal metatarsal I segment, which he suggests might be metatarsal V. Read from the Wayback Machine copy of 2026-03-24 because the survey's server did not respond on 2026-12-09.",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+Metadata-Version: 2.4
+Name: archosaur
+Version: 0.1.0
+Summary: Independent reimplementation and computational study of a published BMP (GDF5/NOG/pSMAD) Turing model of avian digit segmentation
+License: MIT (original code only; see LICENSE and SOURCE_REGISTER.md)
+Requires-Python: <3.13,>=3.12
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy<3,>=2.1
+Requires-Dist: scipy<2,>=1.14
+Requires-Dist: pydantic<3,>=2.9
+Requires-Dist: matplotlib<4,>=3.9
+Provides-Extra: api
+Requires-Dist: fastapi>=0.115; extra == "api"
+Requires-Dist: uvicorn>=0.32; extra == "api"
+Requires-Dist: opentelemetry-api<1.46; extra == "api"
+Dynamic: license-file
+
+# ARCHOSAUR — From Genes to Form
+
+A computational evolutionary-developmental biology project. It independently implements, and checks numerically, a published reaction–diffusion model of how chicken digits are divided into joint and phalanx segments, then uses it to study how growth and signalling dynamics shape the pattern.
+
+> Modern birds are living dinosaurs, so the chicken digit is a real window into how a dinosaur-lineage limb is patterned. This project studies **avian development**. It does not reconstruct dinosaur genomes, predict extinct anatomy, or design organisms.
+
+## Scientific basis
+
+Grall et al. (2024), *PNAS* 121(2):e2304470121, propose that three components of the BMP pathway form a self-organising Turing system that places joints periodically along a growing digit:
+
+- the ligand **GDF5**;
+- the inhibitor **NOGGIN**;
+- the intracellular effector **pSMAD**.
+
+ARCHOSAUR re-implements their 1D model from the published equations. The reference MATLAB code has no licence, so none was copied (see [SOURCE_REGISTER.md](SOURCE_REGISTER.md)).
+
+## Status (2026-12-04)
+
+| Milestone | Status |
+|---|---|
+| M0 Source audit, equation mapping, pre-registered validation protocol | done |
+| M1 Static solver (two independent numerical methods), linear stability theory, CLI | done |
+| M2 Growing-domain model, Fig. 5B/4E–F benchmarks, pre-registered 580-run study, draft report | done |
+| M3–M4 API, Simulation Studio UI, atlas | not started |
+
+**Reproduction status: qualitative and partial.**
+
+- Reproduced: periodic patterns with the paper's GDF5/NOG/pSMAD phase relations, in the wavelength band predicted by linear theory. Two unrelated solvers agree to 0.3 % at a converged time step.
+- Not reproduced: one published parameter set (SI Fig. S2C, equal diffusivities) forms no pattern.
+- Numerical issue found: the published time step is not converged for pattern selection.
+- Reproduced in the growing model: the paper's Fig. 5B joint-number result (faster growth, longer duration or faster NOG removal each add exactly one band, 10/10 seeds) and the Fig. 4E–F mutant predictions.
+- No comparison against the authors' own numerical output yet.
+
+**Study (draft, [docs/research_report.md](docs/research_report.md)).** Across 580 pre-registered simulations, band count mostly tracks total growth length (R² 0.95). Very fast growth stretches the pattern and forms fewer bands. Signalling coefficients mostly tune spacing, while band count stays fixed. Growth makes outcomes almost independent of the random seed.
+
+Details: [docs/validation.md](docs/validation.md).
+
+## Quick start (macOS / Apple Silicon, CPU only)
+
+Requires [uv](https://docs.astral.sh/uv/).
+
+Install the pinned dependencies (uses `uv.lock`):
+
+```bash
+uv sync
+```
+
+Run the unit tests (about 10 s):
+
+```bash
+uv run pytest
+```
+
+List the published parameter presets:
+
+```bash
+uv run archosaur presets
+```
+
+Run the linear Turing analysis:
+
+```bash
+uv run archosaur stability --preset fig3b_static
+```
+
+Run one simulation (about 6 s) and write it to `results/runs/<id>/`:
+
+```bash
+uv run archosaur simulate --preset fig3b_static --dt 0.01
+```
+
+Run all pre-registered static validation gates (about 6 min):
+
+```bash
+uv run python experiments/validate_static.py
+```
+
+Run the growth gates, Fig. 5B and Fig. 4E–F (about 30 s):
+
+```bash
+uv run python experiments/validate_growth.py
+```
+
+Run the pre-registered research study, 580 simulations (about 3 min):
+
+```bash
+uv run python experiments/run_study.py
+```
+
+## Repository map
+
+| Path | Contents |
+|---|---|
+| `backend/archosaur/models/` | equations (`bmp_turing.py`) and sourced presets |
+| `backend/archosaur/numerics/` | spectral and finite-difference operators, IMEX and BDF solvers, growing-digit solver |
+| `backend/archosaur/analysis/` | linear stability, peak detection, pattern metrics |
+| `experiments/` | validation and research scripts |
+| `results/validation/`, `results/study_v1/` | validation and study outputs, figures (generated) |
+| `docs/` | validation and study protocols, validation results, research report draft |
+| `SCIENTIFIC_SPEC.md` | equation-to-code table, numerical methods, open questions |
+| `SOURCE_REGISTER.md`, `sources/manifest.json` | provenance and licences |
+| `DECISIONS.md` | every non-obvious choice, with reasons |
+| `PLAN.md` | milestones and next steps |
+
+## Limitations
+
+- The model is one-dimensional and non-dimensional, and its authors call the growth formulation "highly simplified".
+- GDF5-mRNA peaks are *candidate joint-associated regions*, not anatomical joints.
+- Agreement between the model and experiment is the authors' result. This project verifies the *mathematics and numerics*, which is model validation, not biological validation.
+
+## Credits
+
+- Model and parameters: Grall, Feregrino, Fischer, De Courten, Sacher, Hiscock & Tschopp (2024), CC BY 4.0.
+- This repository's code is original. It was written with AI assistance (Claude) under the owner's direction.
+
+See `CITATION.cff`.
