@@ -1,6 +1,6 @@
 # Growth, duration and NOG dynamics in a BMP Turing model of avian digit segmentation
 
-*Draft, 2026-12-04. Every result below comes from executed, archived runs: `results/validation/`, `results/study_v1/`. Pre-registered analyses are marked; post-hoc ones are labelled.*
+*Draft, 2026-12-04; §4.4 added 2026-12-10. Every result below comes from executed, archived runs: `results/validation/`, `results/study_v1/`, `results/study_v2/`. Pre-registered analyses are marked; post-hoc ones are labelled.*
 
 ## Abstract
 
@@ -13,7 +13,7 @@ We re-implemented, independently and from the published equations, the one-dimen
 - They reproduce the paper's two loss-of-function predictions (Fig. 4E–F).
 - One published parameter set (equal diffusivities, SI Fig. S2C) does not pattern, and the published time step (dt = 0.02) is not converged for static pattern selection.
 
-**Study.** In a pre-registered study of 580 growing-domain simulations, final band count was explained mostly by total growth length v·T (R² = 0.95 on modal counts). At equal growth length, slower-but-longer growth tended to give *more* bands than faster-but-shorter growth (3 of 14 iso-length groups differed, all in that direction). Doubling the growth rate at fixed duration *reduced* the band count relative to 1.5× (non-monotonic), with spacing stretched to 20.8 vs 14.4. Over 0.5–2× of baseline, three reaction/diffusion coefficients (NOG production, complex diffusion, complex dissociation) and the patterning-zone length changed band spacing by 17–27 % without changing band count, whereas NOG removal changed both. Post-hoc, the routes to an extra band differ in spacing: duration and growth routes add bands at about the baseline spacing, while NOG removal and tip-dominated growth shorten it.
+**Study.** In a pre-registered study of 580 growing-domain simulations, final band count was explained mostly by total growth length v·T (R² = 0.95 on modal counts). At equal growth length, slower-but-longer growth tended to give *more* bands than faster-but-shorter growth (3 of 14 iso-length groups differed, all in that direction). Doubling the growth rate at fixed duration *reduced* the band count relative to 1.5× (non-monotonic), with spacing stretched to 20.8 vs 14.4. Over 0.5–2× of baseline, three reaction/diffusion coefficients (NOG production, complex diffusion, complex dissociation) and the patterning-zone length changed band spacing by 17–27 % without changing band count, whereas NOG removal changed both. Post-hoc, the routes to an extra band differed in spacing. A second pre-registered study measured spacing at the moment each band commits, before later stretching: longer duration leaves the laid-down spacing unchanged (within 5 %), faster NOG removal shortens it by 21 % at 2×, and tip-dominated growth shortens it by 15 % (f_tip 0.4 → 1.0), so the tip effect is mostly a real change in the spacing laid down, not only less stretching. The growth-rate prediction could not be judged as registered.
 
 These are properties of a deliberately simplified mathematical model, not measurements of embryos.
 
@@ -107,7 +107,33 @@ Observations:
 
 ### 4.3 Post-hoc: different routes, different spacing (`figures/POSTHOC_routes_count_vs_spacing.png`)
 
-*Not pre-registered.* Increasing duration adds bands with spacing near the baseline (14.4 → 15.0). Increasing growth rate does the same up to 1.5× (15.5). Increasing NOG removal or the tip-growth fraction adds bands by *shortening* spacing (to 11.6–12.9). This mirrors the reasoning Grall et al. applied to real digits III and IV. They used the initial length of newly formed phalanges as a proxy for wavelength, and argued that digit IV's extra phalanx partly reflects a shorter wavelength rather than faster growth. In this model that logic holds in principle: spacing at formation separates "more time/growth" from "shorter wavelength". Our spacing is measured in the final frame, after uniform stretching, so a cleaner test would measure spacing at the moment each band commits. That is left as future work.
+*Not pre-registered.* Increasing duration adds bands with spacing near the baseline (14.4 → 15.0). Increasing growth rate does the same up to 1.5× (15.5). Increasing NOG removal or the tip-growth fraction adds bands by *shortening* spacing (to 11.6–12.9). This mirrors the reasoning Grall et al. applied to real digits III and IV. They used the initial length of newly formed phalanges as a proxy for wavelength, and argued that digit IV's extra phalanx partly reflects a shorter wavelength rather than faster growth. In this model that logic holds in principle: spacing at formation separates "more time/growth" from "shorter wavelength". Our spacing is measured in the final frame, after uniform stretching, so a cleaner test would measure spacing at the moment each band commits. Study v2 (§4.4) does that.
+
+### 4.4 Pre-registered study v2: spacing at commitment (`results/study_v2/`)
+
+*Pre-registered* in `docs/study_v2_protocol.md` (frozen 2026-12-10, committed before any commitment-time spacing was computed). The 400 Q1 configurations were re-run unchanged. For each band, spacing to its proximal neighbour was measured in the first saved frame from which the band stays in the committed (frozen) zone; committed tissue changes afterwards only by uniform stretching.
+
+**Checks.**
+- **C1, determinism:** all 400 runs reproduced the stored study v1 band count and final spacing exactly, with identical configuration hashes. No run failed.
+- **C2, no-stretch identity:** at f_tip = 1 (no uniform growth), commitment and final spacing were identical on all 20 band pairs (difference 0.0; allowed: one cell, 0.43).
+
+**Predictions** (level value = median over 10 seeds of each run's median commitment spacing; baseline 13.5):
+
+| | Prediction | Result | Verdict |
+|---|---|---|---|
+| P1 | Duration (0.5–2×): within 10 % of baseline | −4.8 % to +1.6 % | **holds** |
+| P2 | Growth rate (0.5–1.5×): within 10 % | at 0.5× no run had two committed bands; 0.75–1.5×: −1.6 % to +7.9 % | **not evaluable as registered** |
+| P3 | NOG removal: ≥ 10 % shorter at 2× | 13.5 → 10.7 (−21 %) | **holds** |
+| P4a | f_tip is a stretching artefact: within 10 % at every level | +11 % at f_tip 0.6 | **does not hold** |
+| P4b | f_tip changes the laid-down spacing: ≥ 10 % shorter at 1.0 than at 0.4 | 14.6 → 12.5 (−15 %) | **holds** |
+
+Seed ranges are narrow (most levels give the same value in all 10 seeds; `results/study_v2/summary.json`). Uniform growth stretches committed spacing afterwards by a median 0–14 % at most levels, and by 24 % at growth rate 2×.
+
+**Reading.** The v1 route signature survives the cleaner measurement. Longer duration adds bands without changing the spacing laid down; NOG removal and tip-dominated growth shorten it. For f_tip, about nine-tenths of the final-frame change (−16.7 %) is already present at commitment (−14.7 %), so it is mainly a wavelength effect, not only an absence of later stretching. The f_tip curve is not monotonic (0.6 is wider than 0.4). Faster growth *widens* the laid-down spacing at 1.5× (+8 %) and 2× (+25 %), on top of extra stretching, a result outside the registered predictions.
+
+**Post-hoc check on the measurement** (not pre-registered). Levels with fewer bands measure only the first interval, which is shorter than later ones (12.9 vs 14.2 at baseline), so a level median can shift simply because different intervals are included. Comparing the first interval alone at every level gives the same conclusions: it is 12.9 at every duration level, falls from 17.2 to 9.9 across μ_N 0.5–2×, falls from 14.6 to 12.0 across f_tip 0.4–1.0, and rises from 12.9 at baseline growth rate to 15.5 at 2×.
+
+**Limits.** Spacings are quantised to the cell width (0.43, about 3 % of baseline spacing), and most runs give only two or three committed pairs. Frames are saved once per time unit, so commitment can be detected up to one unit late. Commitment is the model's hard freeze, not a biological measurement.
 
 ## 5 Discussion
 
@@ -123,7 +149,7 @@ Observations:
 
 **Limitations.**
 - The model is 1D and non-dimensional; growth is imposed, not emergent; commitment is a hard freeze at a fixed distance.
-- Spacing is measured after stretching.
+- Study v1 spacing is measured after stretching; study v2 measures it at commitment, but with only two or three committed intervals per run and cell-width resolution.
 - Parameter ranges are 0.5–2× around a single baseline, so global behaviour is unknown.
 - The PFR is a relaxation boundary, not a mechanism.
 - There is no numerical comparison with the authors' code (no MATLAB/Octave).
@@ -162,6 +188,12 @@ The post-hoc figure:
 
 ```bash
 uv run python experiments/posthoc_routes.py
+```
+
+Study v2, spacing at commitment (about 3 min; stops if check C1 or C2 fails):
+
+```bash
+uv run python experiments/run_study_v2.py
 ```
 
 Runs are deterministic given the seed. Each study row stores the hash of its full configuration.

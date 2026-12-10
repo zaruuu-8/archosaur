@@ -1,0 +1,6 @@
+{
+  "runs": 400,
+  "wall_s": 169.7,
+  "code_version": "0.1.0",
+  "config": "experiments/configs/study_v2.json"
+}

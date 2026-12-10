@@ -1,0 +1,495 @@
+{
+  "study_id": "study_v2",
+  "code_version": "0.1.0",
+  "protocol": "docs/study_v2_protocol.md",
+  "checks": {
+    "C1": {
+      "passed": true,
+      "runs_compared": 400,
+      "mismatches": [],
+      "failed": 0
+    },
+    "C2": {
+      "passed": true,
+      "pairs": 20,
+      "max_abs_difference": 0.0,
+      "h": 0.4296875
+    }
+  },
+  "levels": {
+    "D_C": {
+      "by_level": {
+        "0.5": {
+          "n": 10,
+          "commit_spacing": 11.6015625,
+          "commit_range": [
+            11.6015625,
+            11.6015625
+          ],
+          "final_spacing": 12.67578125,
+          "stretch_ratio": 1.0934065934065935
+        },
+        "0.75": {
+          "n": 10,
+          "commit_spacing": 12.67578125,
+          "commit_range": [
+            12.67578125,
+            12.890625
+          ],
+          "final_spacing": 13.75,
+          "stretch_ratio": 1.087557603686636
+        },
+        "1.0": {
+          "n": 10,
+          "commit_spacing": 13.53515625,
+          "commit_range": [
+            13.53515625,
+            13.53515625
+          ],
+          "final_spacing": 14.39453125,
+          "stretch_ratio": 1.0651515151515152
+        },
+        "1.5": {
+          "n": 10,
+          "commit_spacing": 14.609375,
+          "commit_range": [
+            14.609375,
+            14.609375
+          ],
+          "final_spacing": 15.25390625,
+          "stretch_ratio": 1.046875
+        },
+        "2.0": {
+          "n": 10,
+          "commit_spacing": 15.68359375,
+          "commit_range": [
+            15.68359375,
+            15.68359375
+          ],
+          "final_spacing": 16.11328125,
+          "stretch_ratio": 1.0285714285714285
+        }
+      },
+      "runs_without_commit_spacing": 0
+    },
+    "T_fixed_v": {
+      "by_level": {
+        "0.5": {
+          "n": 10,
+          "commit_spacing": 12.890625,
+          "commit_range": [
+            12.890625,
+            12.890625
+          ],
+          "final_spacing": 12.890625,
+          "stretch_ratio": 1.0
+        },
+        "0.75": {
+          "n": 10,
+          "commit_spacing": 12.890625,
+          "commit_range": [
+            12.890625,
+            12.890625
+          ],
+          "final_spacing": 13.75,
+          "stretch_ratio": 1.0666666666666667
+        },
+        "1.0": {
+          "n": 10,
+          "commit_spacing": 13.53515625,
+          "commit_range": [
+            13.53515625,
+            13.53515625
+          ],
+          "final_spacing": 14.39453125,
+          "stretch_ratio": 1.0651515151515152
+        },
+        "1.5": {
+          "n": 10,
+          "commit_spacing": 13.75,
+          "commit_range": [
+            13.75,
+            14.1796875
+          ],
+          "final_spacing": 14.82421875,
+          "stretch_ratio": 1.0625
+        },
+        "2.0": {
+          "n": 10,
+          "commit_spacing": 13.75,
+          "commit_range": [
+            13.75,
+            13.75
+          ],
+          "final_spacing": 15.0390625,
+          "stretch_ratio": 1.078125
+        }
+      },
+      "runs_without_commit_spacing": 0
+    },
+    "fraction_tip": {
+      "by_level": {
+        "0.4": {
+          "n": 10,
+          "commit_spacing": 14.609375,
+          "commit_range": [
+            14.609375,
+            14.609375
+          ],
+          "final_spacing": 15.46875,
+          "stretch_ratio": 1.0588235294117647
+        },
+        "0.6": {
+          "n": 10,
+          "commit_spacing": 15.0390625,
+          "commit_range": [
+            15.0390625,
+            15.0390625
+          ],
+          "final_spacing": 16.328125,
+          "stretch_ratio": 1.1428571428571428
+        },
+        "0.8": {
+          "n": 10,
+          "commit_spacing": 13.53515625,
+          "commit_range": [
+            13.53515625,
+            13.53515625
+          ],
+          "final_spacing": 14.39453125,
+          "stretch_ratio": 1.0651515151515152
+        },
+        "0.9": {
+          "n": 10,
+          "commit_spacing": 13.10546875,
+          "commit_range": [
+            12.890625,
+            13.10546875
+          ],
+          "final_spacing": 13.3203125,
+          "stretch_ratio": 1.0172413793103448
+        },
+        "1.0": {
+          "n": 10,
+          "commit_spacing": 12.4609375,
+          "commit_range": [
+            12.4609375,
+            12.4609375
+          ],
+          "final_spacing": 12.890625,
+          "stretch_ratio": 1.0
+        }
+      },
+      "runs_without_commit_spacing": 0
+    },
+    "k_off": {
+      "by_level": {
+        "0.5": {
+          "n": 10,
+          "commit_spacing": 15.46875,
+          "commit_range": [
+            15.46875,
+            15.46875
+          ],
+          "final_spacing": 15.68359375,
+          "stretch_ratio": 1.0147058823529411
+        },
+        "0.75": {
+          "n": 10,
+          "commit_spacing": 13.96484375,
+          "commit_range": [
+            13.96484375,
+            13.96484375
+          ],
+          "final_spacing": 15.0390625,
+          "stretch_ratio": 1.0777988614800758
+        },
+        "1.0": {
+          "n": 10,
+          "commit_spacing": 13.53515625,
+          "commit_range": [
+            13.53515625,
+            13.53515625
+          ],
+          "final_spacing": 14.39453125,
+          "stretch_ratio": 1.0651515151515152
+        },
+        "1.5": {
+          "n": 10,
+          "commit_spacing": 12.67578125,
+          "commit_range": [
+            12.4609375,
+            12.890625
+          ],
+          "final_spacing": 13.53515625,
+          "stretch_ratio": 1.069700460829493
+        },
+        "2.0": {
+          "n": 10,
+          "commit_spacing": 12.03125,
+          "commit_range": [
+            12.03125,
+            12.03125
+          ],
+          "final_spacing": 13.10546875,
+          "stretch_ratio": 1.091315453384419
+        }
+      },
+      "runs_without_commit_spacing": 0
+    },
+    "mu_N": {
+      "by_level": {
+        "0.5": {
+          "n": 10,
+          "commit_spacing": 17.1875,
+          "commit_range": [
+            17.1875,
+            17.1875
+          ],
+          "final_spacing": 18.4765625,
+          "stretch_ratio": 1.075
+        },
+        "0.75": {
+          "n": 10,
+          "commit_spacing": 15.25390625,
+          "commit_range": [
+            15.25390625,
+            15.25390625
+          ],
+          "final_spacing": 15.8984375,
+          "stretch_ratio": 1.0441176470588234
+        },
+        "1.0": {
+          "n": 10,
+          "commit_spacing": 13.53515625,
+          "commit_range": [
+            13.53515625,
+            13.53515625
+          ],
+          "final_spacing": 14.39453125,
+          "stretch_ratio": 1.0651515151515152
+        },
+        "1.5": {
+          "n": 10,
+          "commit_spacing": 11.6015625,
+          "commit_range": [
+            11.6015625,
+            11.81640625
+          ],
+          "final_spacing": 12.4609375,
+          "stretch_ratio": 1.0755494505494507
+        },
+        "2.0": {
+          "n": 10,
+          "commit_spacing": 10.7421875,
+          "commit_range": [
+            10.7421875,
+            11.171875
+          ],
+          "final_spacing": 11.6015625,
+          "stretch_ratio": 1.06
+        }
+      },
+      "runs_without_commit_spacing": 0
+    },
+    "patterning_zone": {
+      "by_level": {
+        "0.5": {
+          "n": 10,
+          "commit_spacing": 15.0390625,
+          "commit_range": [
+            15.0390625,
+            15.0390625
+          ],
+          "final_spacing": 16.7578125,
+          "stretch_ratio": 1.1168300653594772
+        },
+        "0.75": {
+          "n": 10,
+          "commit_spacing": 13.75,
+          "commit_range": [
+            13.75,
+            13.75
+          ],
+          "final_spacing": 14.82421875,
+          "stretch_ratio": 1.0796676441837731
+        },
+        "1.0": {
+          "n": 10,
+          "commit_spacing": 13.53515625,
+          "commit_range": [
+            13.53515625,
+            13.53515625
+          ],
+          "final_spacing": 14.39453125,
+          "stretch_ratio": 1.0651515151515152
+        },
+        "1.5": {
+          "n": 10,
+          "commit_spacing": 15.0390625,
+          "commit_range": [
+            15.0390625,
+            15.0390625
+          ],
+          "final_spacing": 15.0390625,
+          "stretch_ratio": 1.0571428571428572
+        },
+        "2.0": {
+          "n": 10,
+          "commit_spacing": 17.6171875,
+          "commit_range": [
+            17.6171875,
+            17.6171875
+          ],
+          "final_spacing": 16.11328125,
+          "stretch_ratio": 1.024390243902439
+        }
+      },
+      "runs_without_commit_spacing": 0
+    },
+    "rho_N": {
+      "by_level": {
+        "0.5": {
+          "n": 10,
+          "commit_spacing": 11.81640625,
+          "commit_range": [
+            11.81640625,
+            12.03125
+          ],
+          "final_spacing": 13.10546875,
+          "stretch_ratio": 1.1097883597883598
+        },
+        "0.75": {
+          "n": 10,
+          "commit_spacing": 13.10546875,
+          "commit_range": [
+            12.890625,
+            13.10546875
+          ],
+          "final_spacing": 13.75,
+          "stretch_ratio": 1.0667408231368185
+        },
+        "1.0": {
+          "n": 10,
+          "commit_spacing": 13.53515625,
+          "commit_range": [
+            13.53515625,
+            13.53515625
+          ],
+          "final_spacing": 14.39453125,
+          "stretch_ratio": 1.0651515151515152
+        },
+        "1.5": {
+          "n": 10,
+          "commit_spacing": 14.39453125,
+          "commit_range": [
+            14.1796875,
+            14.39453125
+          ],
+          "final_spacing": 15.0390625,
+          "stretch_ratio": 1.046875
+        },
+        "2.0": {
+          "n": 10,
+          "commit_spacing": 15.0390625,
+          "commit_range": [
+            15.0390625,
+            15.0390625
+          ],
+          "final_spacing": 15.46875,
+          "stretch_ratio": 1.0294117647058822
+        }
+      },
+      "runs_without_commit_spacing": 0
+    },
+    "v_fixed_T": {
+      "by_level": {
+        "0.75": {
+          "n": 10,
+          "commit_spacing": 13.3203125,
+          "commit_range": [
+            13.3203125,
+            13.3203125
+          ],
+          "final_spacing": 14.1796875,
+          "stretch_ratio": 1.064516129032258
+        },
+        "1.0": {
+          "n": 10,
+          "commit_spacing": 13.53515625,
+          "commit_range": [
+            13.53515625,
+            13.53515625
+          ],
+          "final_spacing": 14.39453125,
+          "stretch_ratio": 1.0651515151515152
+        },
+        "1.5": {
+          "n": 10,
+          "commit_spacing": 14.609375,
+          "commit_range": [
+            14.609375,
+            14.609375
+          ],
+          "final_spacing": 15.46875,
+          "stretch_ratio": 1.0588235294117647
+        },
+        "2.0": {
+          "n": 10,
+          "commit_spacing": 16.97265625,
+          "commit_range": [
+            16.97265625,
+            16.97265625
+          ],
+          "final_spacing": 20.83984375,
+          "stretch_ratio": 1.2386950904392764
+        }
+      },
+      "runs_without_commit_spacing": 10
+    }
+  },
+  "predictions": {
+    "P1": {
+      "holds": true,
+      "reference": 13.53515625,
+      "relative_change": {
+        "0.5": -0.04761904761904767,
+        "0.75": -0.04761904761904767,
+        "1.0": 0.0,
+        "1.5": 0.015873015873015817,
+        "2.0": 0.015873015873015817
+      }
+    },
+    "P2": {
+      "holds": null,
+      "not_evaluable_at_levels": [
+        0.5
+      ],
+      "reason": "no run at these levels had two committed bands"
+    },
+    "P3": {
+      "holds": true,
+      "reference": 13.53515625,
+      "value": 10.7421875,
+      "relative_change": -0.2063492063492064
+    },
+    "P4a": {
+      "holds": false,
+      "reference": 13.53515625,
+      "relative_change": {
+        "0.4": 0.0793650793650793,
+        "0.6": 0.11111111111111116,
+        "0.8": 0.0,
+        "0.9": -0.031746031746031744,
+        "1.0": -0.07936507936507942
+      }
+    },
+    "P4b": {
+      "holds": true,
+      "reference": 14.609375,
+      "value": 12.4609375,
+      "relative_change": -0.1470588235294118
+    }
+  },
+  "frame_lag_bound": "a commitment frame is at most 1 time unit late; stretching in that unit is at most v(1 - f_tip) over the whole digit"
+}

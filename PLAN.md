@@ -1,6 +1,6 @@
 # Plan
 
-Spec: `05_archosaur_evolutionary_development_lab.md` (owner's brief). Status as of 2026-12-08.
+Spec: `05_archosaur_evolutionary_development_lab.md` (owner's brief). Status as of 2026-12-10.
 
 | Milestone | Content | Status |
 |---|---|---|
@@ -31,7 +31,7 @@ Spec: `05_archosaur_evolutionary_development_lab.md` (owner's brief). Status as 
 
 ## M2 follow-ups (science)
 
-- Measure band spacing *at commitment* (not after stretching) to test the post-hoc route-signature finding properly; pre-register first.
+- ~~Spacing at commitment~~: done as pre-registered study v2 (D-029, report §4.4, 2026-12-10). Its results are not yet shown in the `/study` browser, which serves study v1 only.
 - Interpolation sensitivity (cubic vs linear) and the accumulator option on V7 and Q2.
 - `docs/learning_guide.md`.
 
