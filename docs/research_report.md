@@ -1,6 +1,6 @@
 # Growth, duration and NOG dynamics in a BMP Turing model of avian digit segmentation
 
-*Draft, 2026-12-04; §4.4 added 2026-12-10. Every result below comes from executed, archived runs: `results/validation/`, `results/study_v1/`, `results/study_v2/`. Pre-registered analyses are marked; post-hoc ones are labelled.*
+*Draft, 2026-12-04; §4.4–4.5 added 2026-12-10. Every result below comes from executed, archived runs: `results/validation/`, `results/study_v1/`, `results/study_v2/`, `results/numerics_sensitivity/`. Pre-registered analyses are marked; post-hoc ones are labelled.*
 
 ## Abstract
 
@@ -135,6 +135,20 @@ Seed ranges are narrow (most levels give the same value in all 10 seeds; `result
 
 **Limits.** Spacings are quantised to the cell width (0.43, about 3 % of baseline spacing), and most runs give only two or three committed pairs. Frames are saved once per time unit, so commitment can be detected up to one unit late. Commitment is the model's hard freeze, not a biological measurement.
 
+### 4.5 Pre-registered check: numerical choices in the growth step (`results/numerics_sensitivity/`)
+
+*Pre-registered* in `docs/numerics_sensitivity_protocol.md` (committed before any non-reference run). Two choices are not fixed by the equations: how uniform growth resamples the digit (cubic, as in the reference, or linear) and whether the fractional growth remainder is reset when a cell is added (reference) or carried (exact rate). The V7 gate (4 Fig. 5B presets × 10 seeds × dt 0.02 and 0.01) and the Q2 grid (36 cells × 5 seeds) were re-run under all four combinations: 1,040 runs, none failed. The re-run baseline matched the archived V7 and Q2 results run for run.
+
+| Variant | V7 gate, both dt | Q2 cells with the baseline modal count | R² on v·T (vs on v and T) | Median spacing change (max) |
+|---|---|---|---|---|
+| linear, reset | pass (3 → 4, 4, 4) | 36 / 36 | 0.950 (0.925) | 1.4 % (5.7 %) |
+| cubic, carry | pass | 36 / 36 | 0.950 (0.925) | 0.0 % (3.2 %) |
+| linear, carry | pass | 36 / 36 | 0.950 (0.925) | 1.4 % (5.7 %) |
+
+All four criteria hold for all three variants. Band counts were identical to the baseline in every one of the 1,040 runs, so every count-based conclusion (V7, H1, degeneracy, the 3 of 14 iso-length differences, all with slower-but-longer giving more bands) is unchanged. Spacing moves by about one cell width at most. The carry accumulator ends runs about 0.24 % earlier; the final length is unchanged because runs stop when the tip reaches the box end.
+
+**Limits.** This shows robustness to these two choices only. It is not a comparison with the authors' MATLAB code, which has not been run (D-004), and it does not cover other choices such as the commitment rule or the PFR boundary.
+
 ## 5 Discussion
 
 **What is reproduced.** The model's qualitative claims reproduce from an independent implementation: self-organised antiphase GDF5/pSMAD patterns, sequential distal band addition with a PFR-like tip, extra bands from growth or wavelength changes, and the two mutant phenotypes.
@@ -152,7 +166,7 @@ Seed ranges are narrow (most levels give the same value in all 10 seeds; `result
 - Study v1 spacing is measured after stretching; study v2 measures it at commitment, but with only two or three committed intervals per run and cell-width resolution.
 - Parameter ranges are 0.5–2× around a single baseline, so global behaviour is unknown.
 - The PFR is a relaxation boundary, not a mechanism.
-- There is no numerical comparison with the authors' code (no MATLAB/Octave).
+- There is no numerical comparison with the authors' code (no MATLAB/Octave). Results are robust to the two growth-step choices tested (§4.5), not to every implementation choice.
 - Band counts are model outputs, not anatomical joints.
 - Nothing here bears on non-avian dinosaurs, except that birds are living dinosaurs and the chicken is the reference organism.
 
@@ -188,6 +202,12 @@ The post-hoc figure:
 
 ```bash
 uv run python experiments/posthoc_routes.py
+```
+
+Numerical sensitivity (about 6 min; stops if the baseline does not reproduce the archives):
+
+```bash
+uv run python experiments/numerics_sensitivity.py
 ```
 
 Study v2, spacing at commitment (about 3 min; stops if check C1 or C2 fails):

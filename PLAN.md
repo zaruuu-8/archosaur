@@ -32,7 +32,7 @@ Spec: `05_archosaur_evolutionary_development_lab.md` (owner's brief). Status as 
 ## M2 follow-ups (science)
 
 - ~~Spacing at commitment~~: done as pre-registered study v2 (D-029, report §4.4, 2026-12-10). Its results are not yet shown in the `/study` browser, which serves study v1 only.
-- Interpolation sensitivity (cubic vs linear) and the accumulator option on V7 and Q2.
+- ~~Interpolation and accumulator sensitivity~~: done, pre-registered (D-030, report §4.5, 2026-12-10). All criteria pass; band counts unchanged in all 1,040 runs.
 - `docs/learning_guide.md`.
 
 ## Decisions waiting on the owner

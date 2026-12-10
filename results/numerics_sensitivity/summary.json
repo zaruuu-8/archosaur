@@ -1,0 +1,188 @@
+{
+  "study_id": "numerics_sensitivity",
+  "code_version": "0.1.0",
+  "protocol": "docs/numerics_sensitivity_protocol.md",
+  "D0": {
+    "passed": true,
+    "mismatches": []
+  },
+  "failed": [],
+  "variants": {
+    "baseline": {
+      "N1": {
+        "passes": true,
+        "modal_by_dt": {
+          "0.02": {
+            "fig5b_reference": 3,
+            "fig5b_faster_growth": 4,
+            "fig5b_longer_duration": 4,
+            "fig5b_shorter_wavelength": 4
+          },
+          "0.01": {
+            "fig5b_reference": 3,
+            "fig5b_faster_growth": 4,
+            "fig5b_longer_duration": 4,
+            "fig5b_shorter_wavelength": 4
+          }
+        },
+        "fraction_v7_runs_equal_to_baseline": 1.0
+      },
+      "N2": {
+        "passes": true,
+        "cells_equal": 36,
+        "cells_compared": 36,
+        "differing_cells": [],
+        "fraction_q2_runs_equal_to_baseline": 1.0
+      },
+      "N3": {
+        "passes": true,
+        "r2_growth_length": 0.950347287403792,
+        "r2_v_and_T": 0.9251322751322751
+      },
+      "N4": {
+        "passes": true,
+        "median_abs_relative_change": 0.0,
+        "max_abs_relative_change": 0.0
+      },
+      "descriptive": {
+        "median_end_time_change": 0.0,
+        "median_final_length_change": 0.0,
+        "iso_groups_differing": 3,
+        "iso_groups": 14,
+        "iso_differing_slower_longer_more": 3
+      }
+    },
+    "L": {
+      "N1": {
+        "passes": true,
+        "modal_by_dt": {
+          "0.02": {
+            "fig5b_reference": 3,
+            "fig5b_faster_growth": 4,
+            "fig5b_longer_duration": 4,
+            "fig5b_shorter_wavelength": 4
+          },
+          "0.01": {
+            "fig5b_reference": 3,
+            "fig5b_faster_growth": 4,
+            "fig5b_longer_duration": 4,
+            "fig5b_shorter_wavelength": 4
+          }
+        },
+        "fraction_v7_runs_equal_to_baseline": 1.0
+      },
+      "N2": {
+        "passes": true,
+        "cells_equal": 36,
+        "cells_compared": 36,
+        "differing_cells": [],
+        "fraction_q2_runs_equal_to_baseline": 1.0
+      },
+      "N3": {
+        "passes": true,
+        "r2_growth_length": 0.950347287403792,
+        "r2_v_and_T": 0.9251322751322751
+      },
+      "N4": {
+        "passes": true,
+        "median_abs_relative_change": 0.013513513513513487,
+        "max_abs_relative_change": 0.05714285714285716
+      },
+      "descriptive": {
+        "median_end_time_change": 0.0,
+        "median_final_length_change": 0.0,
+        "iso_groups_differing": 3,
+        "iso_groups": 14,
+        "iso_differing_slower_longer_more": 3
+      }
+    },
+    "C": {
+      "N1": {
+        "passes": true,
+        "modal_by_dt": {
+          "0.02": {
+            "fig5b_reference": 3,
+            "fig5b_faster_growth": 4,
+            "fig5b_longer_duration": 4,
+            "fig5b_shorter_wavelength": 4
+          },
+          "0.01": {
+            "fig5b_reference": 3,
+            "fig5b_faster_growth": 4,
+            "fig5b_longer_duration": 4,
+            "fig5b_shorter_wavelength": 4
+          }
+        },
+        "fraction_v7_runs_equal_to_baseline": 1.0
+      },
+      "N2": {
+        "passes": true,
+        "cells_equal": 36,
+        "cells_compared": 36,
+        "differing_cells": [],
+        "fraction_q2_runs_equal_to_baseline": 1.0
+      },
+      "N3": {
+        "passes": true,
+        "r2_growth_length": 0.950347287403792,
+        "r2_v_and_T": 0.9251322751322751
+      },
+      "N4": {
+        "passes": true,
+        "median_abs_relative_change": 0.0,
+        "max_abs_relative_change": 0.032258064516129004
+      },
+      "descriptive": {
+        "median_end_time_change": -0.0024012728781835357,
+        "median_final_length_change": 0.0,
+        "iso_groups_differing": 3,
+        "iso_groups": 14,
+        "iso_differing_slower_longer_more": 3
+      }
+    },
+    "LC": {
+      "N1": {
+        "passes": true,
+        "modal_by_dt": {
+          "0.02": {
+            "fig5b_reference": 3,
+            "fig5b_faster_growth": 4,
+            "fig5b_longer_duration": 4,
+            "fig5b_shorter_wavelength": 4
+          },
+          "0.01": {
+            "fig5b_reference": 3,
+            "fig5b_faster_growth": 4,
+            "fig5b_longer_duration": 4,
+            "fig5b_shorter_wavelength": 4
+          }
+        },
+        "fraction_v7_runs_equal_to_baseline": 1.0
+      },
+      "N2": {
+        "passes": true,
+        "cells_equal": 36,
+        "cells_compared": 36,
+        "differing_cells": [],
+        "fraction_q2_runs_equal_to_baseline": 1.0
+      },
+      "N3": {
+        "passes": true,
+        "r2_growth_length": 0.950347287403792,
+        "r2_v_and_T": 0.9251322751322751
+      },
+      "N4": {
+        "passes": true,
+        "median_abs_relative_change": 0.014285714285714235,
+        "max_abs_relative_change": 0.05714285714285716
+      },
+      "descriptive": {
+        "median_end_time_change": -0.0024012728781835357,
+        "median_final_length_change": 0.0,
+        "iso_groups_differing": 3,
+        "iso_groups": 14,
+        "iso_differing_slower_longer_more": 3
+      }
+    }
+  }
+}

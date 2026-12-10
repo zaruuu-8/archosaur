@@ -104,6 +104,10 @@ Paired by seed, every variant is exactly +1 in 10/10 seeds at both time steps: *
 
 The NOG-null run reports a negative concentration of order −5e-35 (round-off); not clipped.
 
+## V7 and Q2 under alternative growth-step numerics (2026-12-10, pre-registered)
+
+Linear vs cubic stretch interpolation and carry vs reset accumulator, all four combinations (`docs/numerics_sensitivity_protocol.md`, D-030). 1,040 runs, none failed; the re-run baseline matched the archives exactly. V7 passes at dt 0.02 and 0.01 under every variant (modal 3 → 4, 4, 4), and every run's band count equals the baseline's. Q2 spacing changes by a median 0–1.4 % (max 5.7 %). Details: `results/numerics_sensitivity/summary.json`, research report §4.5.
+
 ## Unit tests
 
 46 scientific-core tests, all passing (2026-12-04, `uv run pytest`, ~17 s); 21 API tests were added in Milestone 3 (below). The 17 growth tests cover: stretch preserving constants and linear profiles; committed cells exactly frozen; tip growth rate; stop at the box end; outside cells masked as NaN; homogeneous state preserved; every growth preset finite. They cover:
