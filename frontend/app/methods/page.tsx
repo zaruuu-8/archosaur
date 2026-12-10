@@ -49,6 +49,7 @@ export default function Methods() {
           <tr><td>Independent solver agreement at dt ≤ 0.01</td><td><span className="pill pass">pass</span> NRMSE 0.0028 at dt 0.01, 0.0018 at dt 0.005</td></tr>
           <tr><td>Agreement at the published dt 0.02</td><td><span className="pill fail">fail</span> selects a neighbouring pattern; research runs use dt 0.01</td></tr>
           <tr><td>Peak count read from Fig. 3B</td><td><span className="pill fail">fail</span> 4 interior peaks vs about 6 in the figure (ambiguous)</td></tr>
+          <tr><td>Doubling NOG removal from the Fig. 3B value shortens the wavelength</td><td><span className="pill fail">fail</span> the pattern disappears instead; at the lower values used in Fig. S7B and Fig. 5B, faster NOG removal does shorten it (checked afterwards)</td></tr>
           <tr><td>Equal-diffusivity parameter set (SI Fig. S2C)</td><td><span className="pill fail">fail</span> linearly stable, no pattern in either solver; unresolved</td></tr>
           <tr><td>Fig. 5B: faster growth, longer growth or faster NOG removal each add one band</td><td><span className="pill pass">pass</span> 10 of 10 seeds, dt 0.02 and 0.01</td></tr>
           <tr><td>Fig. 4E–F in-silico GDF5-signalling and NOG nulls</td><td><span className="pill pass">pass</span> (the GDF5 null is true by construction)</td></tr>

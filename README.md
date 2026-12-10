@@ -20,7 +20,7 @@ ARCHOSAUR re-implements their 1D model from the published equations. The referen
 |---|---|
 | M0 Source audit, equation mapping, pre-registered validation protocol | done |
 | M1 Static solver (two independent numerical methods), linear stability theory, CLI | done |
-| M2 Growing-domain model, Fig. 5B/4E–F benchmarks, pre-registered 580-run study, draft report | done |
+| M2 Growing-domain model, Fig. 5B/4E–F benchmarks, pre-registered 580-run study, research report | done |
 | M3 Job API, Simulation Studio, gene network, experiment log, comparison, export | done |
 | M4 Species atlas, research library (Science vs Fiction), study browser, CI, demo storyboard | done (CI written, not yet run on GitHub) |
 
@@ -32,7 +32,7 @@ ARCHOSAUR re-implements their 1D model from the published equations. The referen
 - Reproduced in the growing model: the paper's Fig. 5B joint-number result (faster growth, longer duration or faster NOG removal each add exactly one band, 10/10 seeds) and the Fig. 4E–F mutant predictions.
 - No comparison against the authors' own numerical output yet.
 
-**Study (draft, [docs/research_report.md](docs/research_report.md)).** Across 580 pre-registered simulations, band count mostly tracks total growth length (R² 0.95). Very fast growth stretches the pattern and forms fewer bands. Signalling coefficients mostly tune spacing, while band count stays fixed. Growth makes outcomes almost independent of the random seed.
+**Study ([docs/research_report.md](docs/research_report.md), v1.0).** Across 580 pre-registered simulations, band count mostly tracks total growth length (R² 0.95). Signalling coefficients mostly tune spacing, while band count stays fixed. Growth makes outcomes almost independent of the random seed. A second pre-registered study measured spacing when each band is frozen: longer growth adds bands at unchanged spacing, while faster NOG removal and tip-dominated growth shorten it. Band counts are unchanged under alternative interpolation and growth-accumulation schemes (1,040 runs).
 
 Details: [docs/validation.md](docs/validation.md).
 
@@ -152,7 +152,7 @@ uv run python scripts/ci_benchmark.py
 | `frontend/` | Next.js Studio (landing, studio, network, log, compare, study, atlas, library, methods) and Playwright tests |
 | `experiments/` | validation and research scripts |
 | `results/validation/`, `results/study_v1/` | validation and study outputs, figures (generated) |
-| `docs/` | validation and study protocols, validation results, research report draft, demo storyboard, deployment notes |
+| `docs/` | validation and study protocols, validation results, research report, demo storyboard, deployment notes |
 | `SCIENTIFIC_SPEC.md` | equation-to-code table, numerical methods, open questions |
 | `SOURCE_REGISTER.md`, `sources/manifest.json` | provenance and licences |
 | `DECISIONS.md` | every non-obvious choice, with reasons |

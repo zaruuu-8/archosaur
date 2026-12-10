@@ -6,7 +6,7 @@ Spec: `05_archosaur_evolutionary_development_lab.md` (owner's brief). Status as 
 |---|---|---|
 | M0 Source gate | Paper, SI, scripts, licence, GEO verified; equations mapped; validation protocol frozen | **Done** |
 | M1 Scientific prototype | Static solver (2 independent methods), linear theory, CLI, tests, static reference comparison | **Done**; reproduction is *qualitative/partial* (docs/validation.md) |
-| M2 Growth + original research | Growing domain, V7 (Fig. 5B), V8 (Fig. 4E–F), pre-registered 580-run study, draft report | **Done** (docs/research_report.md is a draft) |
+| M2 Growth + original research | Growing domain, V7 (Fig. 5B), V8 (Fig. 4E–F), pre-registered 580-run study, research report | **Done**; report finalised as v1.0 on 2026-12-10 |
 | M3 Functional product | FastAPI job API, Simulation Studio (Next.js), network/evidence panels, run log, compare, export | **Done** (2026-12-05) |
 | M4 Portfolio layer | Species atlas, Science vs Fiction, study browser, CI, storyboard | **Done** (2026-12-08); CI not yet run on GitHub |
 
@@ -22,12 +22,13 @@ Spec: `05_archosaur_evolutionary_development_lab.md` (owner's brief). Status as 
 - Species atlas (`/atlas`, `GET /api/atlas`): PBDB-derived cladogram and occurrence ranges, 6 species × 5 traits with evidence labels; 8 cells originally "Not yet sourced", all filled on 2026-12-09 (D-028).
 - Research library (`/library`, `GET /api/library`): Science vs Fiction (5 topics), limitations, equation glossary, all 18 sources with verification level.
 - CI workflow and `scripts/ci_benchmark.py`; `docs/demo_storyboard.md`; `docs/deployment.md`.
-- Not done: a bounded `POST /api/sweeps` (D-026); a hand-drawn bird-limb illustration for the landing hero (the hero shows the last real run instead); finalising `docs/research_report.md` (still a draft).
+- Not done: a bounded `POST /api/sweeps` (D-026); a hand-drawn bird-limb illustration for the landing hero (the hero shows the last real run instead). (The research report was finalised on 2026-12-10.)
 
 ## Next steps (proposed, not started)
 
-1. Science follow-ups below; then finalise the research report.
-2. Push to a private GitHub repository (owner's decision) so CI runs.
+1. `docs/learning_guide.md`.
+2. Show study v2 and the numerical-sensitivity results in the `/study` browser.
+3. Push to a private GitHub repository (owner's decision) so CI runs.
 
 ## M2 follow-ups (science)
 

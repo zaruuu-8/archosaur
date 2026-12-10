@@ -97,3 +97,6 @@ The v1 route signature (research report §4.3) was post-hoc and measured after s
 
 **D-030 (2026-12-10) Numerical sensitivity of growth results, pre-registered.**
 The stretch interpolation (cubic vs linear) and growth accumulator (reset vs carry) are implementation choices not fixed by the equations (D-011). Before running any non-reference option, the criteria for V7 and the study v1 Q2 conclusions were frozen in `docs/numerics_sensitivity_protocol.md`; the baseline is re-run and must reproduce the archived results first.
+
+**D-031 (2026-12-10) Research report v1.0.**
+The report was finalised after re-checking every number against the archived result files. Two errors in the draft were corrected and are listed in the report (§6): the A5 spacing statement held only for growth lengths of 50.4 and above, and the verification table did not show the three pre-registered gate failures V1d, V2b and V5. The Methods page in the studio now also lists V5.
