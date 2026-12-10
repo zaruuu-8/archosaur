@@ -26,15 +26,14 @@ Spec: `05_archosaur_evolutionary_development_lab.md` (owner's brief). Status as 
 
 ## Next steps (proposed, not started)
 
-1. `docs/learning_guide.md`.
-2. Show study v2 and the numerical-sensitivity results in the `/study` browser.
-3. Push to a private GitHub repository (owner's decision) so CI runs.
+1. Show study v2 and the numerical-sensitivity results in the `/study` browser.
+2. Push to a private GitHub repository (owner's decision) so CI runs.
 
 ## M2 follow-ups (science)
 
 - ~~Spacing at commitment~~: done as pre-registered study v2 (D-029, report §4.4, 2026-12-10). Its results are not yet shown in the `/study` browser, which serves study v1 only.
 - ~~Interpolation and accumulator sensitivity~~: done, pre-registered (D-030, report §4.5, 2026-12-10). All criteria pass; band counts unchanged in all 1,040 runs.
-- `docs/learning_guide.md`.
+- ~~`docs/learning_guide.md`~~: written 2026-12-10 (D-032).
 
 ## Decisions waiting on the owner
 

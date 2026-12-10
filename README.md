@@ -36,6 +36,8 @@ ARCHOSAUR re-implements their 1D model from the published equations. The referen
 
 Details: [docs/validation.md](docs/validation.md).
 
+New to the model? [docs/learning_guide.md](docs/learning_guide.md) walks from the biology through the equations, numerics and results, with commands to run and questions to check your understanding.
+
 ## Quick start (macOS / Apple Silicon, CPU only)
 
 Requires [uv](https://docs.astral.sh/uv/).
@@ -152,7 +154,7 @@ uv run python scripts/ci_benchmark.py
 | `frontend/` | Next.js Studio (landing, studio, network, log, compare, study, atlas, library, methods) and Playwright tests |
 | `experiments/` | validation and research scripts |
 | `results/validation/`, `results/study_v1/` | validation and study outputs, figures (generated) |
-| `docs/` | validation and study protocols, validation results, research report, demo storyboard, deployment notes |
+| `docs/` | validation and study protocols, validation results, research report, learning guide, demo storyboard, deployment notes |
 | `SCIENTIFIC_SPEC.md` | equation-to-code table, numerical methods, open questions |
 | `SOURCE_REGISTER.md`, `sources/manifest.json` | provenance and licences |
 | `DECISIONS.md` | every non-obvious choice, with reasons |

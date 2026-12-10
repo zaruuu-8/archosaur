@@ -58,7 +58,7 @@ Equations: SI Theory Supplement S1 (Eqs. 1–4) and S3 (Eqs. 20–21). Code: `ba
 | ū | initial_conditions | homogeneous start | (0.02, 0.26, 0.02, 0.006) |
 | L, N, dt, t_end, seed | — | domain, grid, step, duration, seed | 45, 256, 0.02, 1000, 1 |
 
-The scripts' initial conditions are rounded steady states. The exact steady state (§4) is (0.02149, 0.26474, 0.02149, 0.00569). `test_steady_state_matches_reference_initial_conditions` enforces agreement within 10 %.
+The scripts' initial conditions are rounded steady states. The exact steady state (§4) is (0.02154, 0.26466, 0.02154, 0.00570), as computed by `analysis/stability.steady_state` and recorded in `results/validation/static_validation.json`. `test_steady_state_matches_reference_initial_conditions` enforces agreement within 10 %.
 
 All presets with sources: `backend/archosaur/models/presets.py`.
 

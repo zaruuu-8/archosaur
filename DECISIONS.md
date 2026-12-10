@@ -100,3 +100,6 @@ The stretch interpolation (cubic vs linear) and growth accumulator (reset vs car
 
 **D-031 (2026-12-10) Research report v1.0.**
 The report was finalised after re-checking every number against the archived result files. Two errors in the draft were corrected and are listed in the report (§6): the A5 spacing statement held only for growth lengths of 50.4 and above, and the verification table did not show the three pre-registered gate failures V1d, V2b and V5. The Methods page in the studio now also lists V5.
+
+**D-032 (2026-12-10) Learning guide; steady-state value corrected in the spec.**
+`docs/learning_guide.md` walks from the biology to the equations, numerics and results, with commands whose outputs were produced by running them. While writing it, `SCIENTIFIC_SPEC.md` §3 was found to quote the steady state as (0.02149, 0.26474, 0.02149, 0.00569); the code and the archived validation give (0.02154, 0.26466, 0.02154, 0.00570). The spec was corrected; no result depended on the quoted value.
