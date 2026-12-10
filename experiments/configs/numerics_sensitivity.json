@@ -1,0 +1,20 @@
+{
+  "study_id": "numerics_sensitivity",
+  "frozen": "2026-12-10",
+  "protocol": "docs/numerics_sensitivity_protocol.md",
+  "variants": {
+    "baseline": {"stretch_interpolation": "cubic", "accumulator": "reset"},
+    "L": {"stretch_interpolation": "linear", "accumulator": "reset"},
+    "C": {"stretch_interpolation": "cubic", "accumulator": "carry"},
+    "LC": {"stretch_interpolation": "linear", "accumulator": "carry"}
+  },
+  "v7": {"presets": ["fig5b_reference", "fig5b_faster_growth", "fig5b_longer_duration", "fig5b_shorter_wavelength"],
+         "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "dt": [0.02, 0.01]},
+  "q2": {"from": "study_v1.q2", "dt": 0.01},
+  "criteria": {
+    "N1": "V7 gate passes at both dt",
+    "N2": {"min_equal_cells": 33, "max_abs_cell_difference": 1},
+    "N3": {"min_r2_growth_length": 0.90, "r2_growth_length_at_least_r2_v_and_T": true},
+    "N4": {"max_median_abs_relative_spacing_change": 0.05}
+  }
+}

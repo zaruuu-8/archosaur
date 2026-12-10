@@ -94,3 +94,6 @@ Seven of the eight "Not yet sourced" cells were filled from sources read on 2026
 
 **D-029 (2026-12-10) Study v2: spacing at commitment, pre-registered.**
 The v1 route signature (research report §4.3) was post-hoc and measured after stretching. Study v2 re-runs the 400 Q1 configurations and measures each band's spacing when it commits. Protocol, predictions and two stopping checks (determinism against v1; no stretching at f_tip = 1) were frozen in `docs/study_v2_protocol.md` before any commitment-time spacing was computed. The f_tip effect is registered as two competing hypotheses (stretching artefact vs real wavelength change) rather than one prediction.
+
+**D-030 (2026-12-10) Numerical sensitivity of growth results, pre-registered.**
+The stretch interpolation (cubic vs linear) and growth accumulator (reset vs carry) are implementation choices not fixed by the equations (D-011). Before running any non-reference option, the criteria for V7 and the study v1 Q2 conclusions were frozen in `docs/numerics_sensitivity_protocol.md`; the baseline is re-run and must reproduce the archived results first.
